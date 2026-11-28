@@ -74,20 +74,20 @@
   * 先用真实 API、固定初始状态和短任务完成单次 Episode，暂不扩充复杂场景或宣称具备完整长期规划能力。
 * **核心仓库**：
 
-| 仓库                                                                   | 定位                | 建议使用方式                                                              |
-| -------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------- |
-| [BalatroEval](https://github.com/ChzhanYeb/BalatroEval)              | 当前主项目             | 继续在现有代码上推进，不重建框架。优先检查 MCP stdio 通信、工具 schema、Agent host 配置、超时与错误处理。 |
+| 仓库                                                                     | 定位                | 建议使用方式                                                              |
+| ---------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------- |
+| [BalatroEval](https://github.com/ChzhanYeb/BalatroEval)                | 当前主项目             | 继续在现有代码上推进，不重建框架。优先检查 MCP stdio 通信、工具 schema、Agent host 配置、超时与错误处理。 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 官方 MCP Python SDK | 对照官方 server/client 示例，重点核对 stdio 生命周期、工具注册、参数 schema、异常返回和协议版本。     |
-| [MCP Servers](https://github.com/modelcontextprotocol/servers)       | 官方参考服务器集合         | 只挑一个简单 server 看目录组织、工具定义和运行方式；不要把所有 server 都部署。                     |
-| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)         | LLM 评价框架          | 作为后续评价任务、Solver、Tool、Scorer 设计的参考；当前不必迁移 BalatroEval 架构。            |
+| [MCP Servers](https://github.com/modelcontextprotocol/servers)         | 官方参考服务器集合         | 只挑一个简单 server 看目录组织、工具定义和运行方式；不要把所有 server 都部署。                     |
+| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)           | LLM 评价框架          | 作为后续评价任务、Solver、Tool、Scorer 设计的参考；当前不必迁移 BalatroEval 架构。            |
 
 * **辅助教程映射（Runoob，遇问题查漏补缺）**：
 
-| 教程                                                                                                              | 学习范围                                     | 使用方式                                     |
-| --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| [Python 3](https://www.runoob.com/python3/python3-tutorial.html)                                                | 模块、函数、类、异常、文件、JSON、迭代器、生成器、装饰器、类型注解、虚拟环境 | 查漏补缺；结合 MCP Server 和 Agent loop 修改现有代码   |
-| [Git](https://www.runoob.com/git/git-tutorial.html)、[Linux](https://www.runoob.com/linux/linux-tutorial.html) | 分支、提交、日志、Linux 文件/进程/权限、Shell 基础         | 每天在真实项目中使用，不单独刷完所有章节                     |
-| [FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html)                                                 | 路由、请求参数、请求体、响应模型、异常处理                    | 只有在 BalatroEval 需要 HTTP API 时学习；先做最小 API |
+| 教程                                                                                                                      | 学习范围                                     | 使用方式                                     |
+| ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| [Python 3](https://www.runoob.com/python3/python3-tutorial.html)                                                        | 模块、函数、类、异常、文件、JSON、迭代器、生成器、装饰器、类型注解、虚拟环境 | 查漏补缺；结合 MCP Server 和 Agent loop 修改现有代码   |
+| [Git](https://www.runoob.com/git/git-tutorial.html)<br/>、<br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html) | 分支、提交、日志、Linux 文件/进程/权限、Shell 基础         | 每天在真实项目中使用，不单独刷完所有章节                     |
+| [FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html)                                                         | 路由、请求参数、请求体、响应模型、异常处理                    | 只有在 BalatroEval 需要 HTTP API 时学习；先做最小 API |
 
 * 注意：MCP 规范以 [MCP 官方文档](https://modelcontextprotocol.io/) 与 Python SDK 为主，Runoob 仅作语法速查。
 * **任务清单**：
@@ -121,13 +121,17 @@
 
 * **辅助教程与书籍映射**：
 
-| 资源                                                                                   | 范围 / 主题                              | 使用方式                              |
-| ------------------------------------------------------------------------------------ | ------------------------------------ | --------------------------------- |
-| Runoob <br/>[NumPy](https://www.runoob.com/numpy/numpy-tutorial.html)                | ndarray、shape、dtype、索引、广播、矩阵运算、线性代数  | 重点掌握 shape、广播、矩阵乘法；每个知识点写小练习      |
-| Runoob <br/>[Pandas](https://www.runoob.com/pandas/pandas-tutorial.html)             | DataFrame、CSV/JSON、缺失值、过滤、分组、合并、统计   | 用于整理训练数据、实验结果和 Agent Trace        |
-| Runoob <br/>[Matplotlib](https://www.runoob.com/matplotlib/matplotlib-tutorial.html) | 折线图、直方图、散点图、图例、坐标轴                   | 绘制训练 Loss、准确率、延迟分布                |
-| Runoob <br/>[SciPy](https://www.runoob.com/scipy/scipy-tutorial.html)                | 常用科学计算和统计模块                          | 按需查阅，不需要系统深挖                      |
-| 《CUDA for LLMs》Ch.4                                                                  | 从 PyTorch、反向传播、NumPy、C 到 CUDA 训练 MLP | 完成 MLP 后阅读，建立高层框架与底层实现联系（亦关联阶段 6） |
+| 资源                                                                                          | 范围 / 主题                              | 使用方式                              |
+| ------------------------------------------------------------------------------------------- | ------------------------------------ | --------------------------------- |
+| Runoob 
+<br /><br/>[NumPy](https://www.runoob.com/numpy/numpy-tutorial.html)                | ndarray、shape、dtype、索引、广播、矩阵运算、线性代数  | 重点掌握 shape、广播、矩阵乘法；每个知识点写小练习      |
+| Runoob 
+<br /><br/>[Pandas](https://www.runoob.com/pandas/pandas-tutorial.html)             | DataFrame、CSV/JSON、缺失值、过滤、分组、合并、统计   | 用于整理训练数据、实验结果和 Agent Trace        |
+| Runoob 
+<br /><br/>[Matplotlib](https://www.runoob.com/matplotlib/matplotlib-tutorial.html) | 折线图、直方图、散点图、图例、坐标轴                   | 绘制训练 Loss、准确率、延迟分布                |
+| Runoob 
+<br /><br/>[SciPy](https://www.runoob.com/scipy/scipy-tutorial.html)                | 常用科学计算和统计模块                          | 按需查阅，不需要系统深挖                      |
+| 《CUDA for LLMs》Ch.4                                                                         | 从 PyTorch、反向传播、NumPy、C 到 CUDA 训练 MLP | 完成 MLP 后阅读，建立高层框架与底层实现联系（亦关联阶段 6） |
 
 * 注意：PyTorch 以 [PyTorch 官方 Tutorials](https://pytorch.org/tutorials/) 为主；`asyncio` 进阶看 [Python asyncio 文档](https://docs.python.org/3/library/asyncio.html)。
 * **学习顺序与实践项目清单**：
@@ -156,10 +160,11 @@
 
 * **辅助教程与书籍映射**：
 
-| 资源                                                                    | 范围 / 主题                              | 使用方式                                                                           |
-| --------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------ |
-| Runoob <br/>[NumPy](https://www.runoob.com/numpy/numpy-tutorial.html) | 广播、矩阵乘法、转置、索引、数值类型                   | 用 NumPy 手工验证 Attention 的张量形状和简单数值计算；主体实现仍用 PyTorch                             |
-| 《CUDA for LLMs》Ch.8                                                   | FlashAttention、Tiling、Online Softmax | 理解 Attention 后阅读，重点掌握 Tiling 与 Online Softmax，再对照 FlashAttention 实现（亦关联阶段 5、6） |
+| 资源                                                                           | 范围 / 主题                              | 使用方式                                                                           |
+| ---------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------ |
+| Runoob 
+<br /><br/>[NumPy](https://www.runoob.com/numpy/numpy-tutorial.html) | 广播、矩阵乘法、转置、索引、数值类型                   | 用 NumPy 手工验证 Attention 的张量形状和简单数值计算；主体实现仍用 PyTorch                             |
+| 《CUDA for LLMs》Ch.8                                                          | FlashAttention、Tiling、Online Softmax | 理解 Attention 后阅读，重点掌握 Tiling 与 Online Softmax，再对照 FlashAttention 实现（亦关联阶段 5、6） |
 
 * **实现、实践与 RTX 4060 约束清单**：
   * 推荐实现顺序：Token Embedding 与位置编码 → Causal Self-Attention → Multi-Head Attention → FFN/SwiGLU → Residual + LayerNorm/RMSNorm → Decoder Block 与 Decoder-only GPT → Causal Language Modeling 数据集与 Next Token Prediction → 训练/验证/Checkpoint/文本生成 → 超参对比。
@@ -188,10 +193,12 @@
 
 * **辅助教程与书籍映射**：
 
-| 资源                                                                                                                                                          | 范围 / 主题          | 使用方式                              |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | --------------------------------- |
-| Runoob <br/>[Pandas](https://www.runoob.com/pandas/pandas-tutorial.html)<br/>、<br/>[Matplotlib](https://www.runoob.com/matplotlib/matplotlib-tutorial.html) | 数据清洗、统计、实验曲线和对照图 | 分析 SFT/DPO 前后结果；不需要为了微调去学习完整数据库开发 |
-| 《CUDA for LLMs》Ch.9                                                                                                                                         | 量化、校准、AWQ/NF4 等  | 与 QLoRA、推理量化实验结合（亦关联阶段 5）         |
+| 资源                                                                                                                                                                         | 范围 / 主题          | 使用方式                              |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | --------------------------------- |
+| Runoob 
+<br /><br/>[Pandas](https://www.runoob.com/pandas/pandas-tutorial.html)<br/> 、
+<br /><br/>[Matplotlib](https://www.runoob.com/matplotlib/matplotlib-tutorial.html) | 数据清洗、统计、实验曲线和对照图 | 分析 SFT/DPO 前后结果；不需要为了微调去学习完整数据库开发 |
+| 《CUDA for LLMs》Ch.9                                                                                                                                                        | 量化、校准、AWQ/NF4 等  | 与 QLoRA、推理量化实验结合（亦关联阶段 5）         |
 
 * **推进路径清单**：
   * **SFT / LoRA**：理解 instruction 数据格式与 prompt/completion/labels/loss mask；跑通小模型 SFT；对比全参微调与 LoRA 的参量、显存和速度；用固定测试集比较微调前后行为。
@@ -221,10 +228,14 @@
 
 * **辅助教程映射（Runoob）**：
 
-| 教程                                                                                                                                                                                                             | 学习范围                            | 使用方式                                        |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | ------------------------------------------- |
-| [FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html)<br/>、<br/>[Python 3](https://www.runoob.com/python3/python3-tutorial.html)<br/>、<br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html) | API 服务、异步调用相关 Python 基础、进程与日志排查 | 结合真实模型调用、工具服务和 Episode Runner 学习            |
-| [SQL](https://www.runoob.com/sql/sql-tutorial.html)<br/>、<br/>[SQLite](https://www.runoob.com/sqlite/sqlite-tutorial.html)<br/>、<br/>[Redis](https://www.runoob.com/redis/redis-tutorial.html)                 | 基础查询、持久化、缓存                     | 仅当 Trace/任务/缓存确实需要数据库时再学；先用 JSONL/SQLite 即可 |
+| 教程                                                                                                                                                                                                                             | 学习范围                            | 使用方式                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------- | ------------------------------------------- |
+| [FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html)<br/> 、
+<br /><br/>[Python 3](https://www.runoob.com/python3/python3-tutorial.html)<br/> 、
+<br /><br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html) | API 服务、异步调用相关 Python 基础、进程与日志排查 | 结合真实模型调用、工具服务和 Episode Runner 学习            |
+| [SQL](https://www.runoob.com/sql/sql-tutorial.html)<br/> 、
+<br /><br/>[SQLite](https://www.runoob.com/sqlite/sqlite-tutorial.html)<br/> 、
+<br /><br/>[Redis](https://www.runoob.com/redis/redis-tutorial.html)                 | 基础查询、持久化、缓存                     | 仅当 Trace/任务/缓存确实需要数据库时再学；先用 JSONL/SQLite 即可 |
 
 * **实验设计与阶段验收清单**：
   * 后续实验方向（端到端稳定后再做，未完成不写成已验证能力）：单步 vs 多步决策、不同 Observation 信息量、Direct prompting vs 显式推理、最终得分 vs 局部决策/Regret、相同初始状态配对比较。
@@ -248,10 +259,13 @@
 
 * **辅助教程与书籍映射**：
 
-| 资源                                                                                                                                                                                                                     | 范围 / 主题                                                                  | 使用方式                                                     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------- |
-| Runoob <br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html)<br/>、<br/>[Docker](https://www.runoob.com/docker/docker-tutorial.html)<br/>、<br/>[FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html) | Linux 进程/资源、容器基础、API 服务                                                  | 用于部署和排障；CUDA、vLLM 本身必须看官方文档                              |
-| 《CUDA for LLMs》Ch.1、Ch.5、Ch.6                                                                                                                                                                                          | 优化栈与自定义 Kernel 时机；Decode 访存特征与 GEMV；GEMV/Softmax/LayerNorm/Top-k/GEMM 优化 | 部署和测量 vLLM 后阅读，理解推理瓶颈与 Kernel 优化（另关联 Ch.8、Ch.9、Ch.12 生态） |
+| 资源                                                                                                                                                                                                                                            | 范围 / 主题                                                                  | 使用方式                                                     |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------- |
+| Runoob 
+<br /><br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html)<br/> 、
+<br /><br/>[Docker](https://www.runoob.com/docker/docker-tutorial.html)<br/> 、
+<br /><br/>[FastAPI](https://www.runoob.com/fastapi/fastapi-tutorial.html) | Linux 进程/资源、容器基础、API 服务                                                  | 用于部署和排障；CUDA、vLLM 本身必须看官方文档                              |
+| 《CUDA for LLMs》Ch.1、Ch.5、Ch.6                                                                                                                                                                                                                 | 优化栈与自定义 Kernel 时机；Decode 访存特征与 GEMV；GEMV/Softmax/LayerNorm/Top-k/GEMM 优化 | 部署和测量 vLLM 后阅读，理解推理瓶颈与 Kernel 优化（另关联 Ch.8、Ch.9、Ch.12 生态） |
 
 * **实验、约束与阶段验收清单**：
   * 实验清单：建小模型推理服务 → 固定长度测 TTFT、TPOT、E2E → 调并发测吞吐与尾延迟 → 观察显存/KV Cache/OOM → 对比长短输入输出与并发 → 读调度、KV Cache、Prefix Cache 代码 → 发现具体瓶颈后再看量化、CUDA Graph、Speculative Decoding 或 Kernel 优化。
@@ -277,10 +291,14 @@
 
 * **辅助教程与书籍映射**：
 
-| 资源                                                                                                                                                                                                                                                                          | 范围 / 主题                                                                                                | 使用方式                                                                               |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
-| Runoob <br/>[C++](https://www.runoob.com/cplusplus/cpp-tutorial.html)<br/>、<br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html)<br/>、<br/>[CMake](https://www.runoob.com/cmake/cmake-tutorial.html)<br/>、<br/>[Git](https://www.runoob.com/git/git-tutorial.html) | C++ 语法复习、编译构建、Linux 工具链、版本管理                                                                           | 查不熟的构建和工具链知识；CUDA 主线用官方资料与专书（含 CUDA C++ Programming Guide、Nsight 与《CUDA for LLMs》） |
-| 《CUDA for LLMs》Ch.2、Ch.3、Ch.6                                                                                                                                                                                                                                               | 线程/Block/Grid 与 Vector Add；朴素 Transpose/GEMM/Softmax/卷积；Coalescing、Warp Reduction、Tiling、Shared Memory | 阶段 6 核心实践章节；进阶读 Ch.7（WMMA/WGMMA/TCGen）、Ch.10（NCCL/TP/PP）、Ch.11（CUTLASS/CuTe）、Ch.12 |
+| 资源                                                                                                                                                                                                                                                                                                         | 范围 / 主题                                                                                                | 使用方式                                                                               |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| Runoob 
+<br /><br/>[C++](https://www.runoob.com/cplusplus/cpp-tutorial.html)<br/> 、
+<br /><br/>[Linux](https://www.runoob.com/linux/linux-tutorial.html)<br/> 、
+<br /><br/>[CMake](https://www.runoob.com/cmake/cmake-tutorial.html)<br/> 、
+<br /><br/>[Git](https://www.runoob.com/git/git-tutorial.html) | C++ 语法复习、编译构建、Linux 工具链、版本管理                                                                           | 查不熟的构建和工具链知识；CUDA 主线用官方资料与专书（含 CUDA C++ Programming Guide、Nsight 与《CUDA for LLMs》） |
+| 《CUDA for LLMs》Ch.2、Ch.3、Ch.6                                                                                                                                                                                                                                                                              | 线程/Block/Grid 与 Vector Add；朴素 Transpose/GEMM/Softmax/卷积；Coalescing、Warp Reduction、Tiling、Shared Memory | 阶段 6 核心实践章节；进阶读 Ch.7（WMMA/WGMMA/TCGen）、Ch.10（NCCL/TP/PP）、Ch.11（CUTLASS/CuTe）、Ch.12 |
 
 * **实验、作品集与阶段验收清单**：
   * 最小作品集：Vector Add、Matrix Transpose、Softmax、LayerNorm、GEMM（加 Tiling）、简化 Attention、PyTorch C++ Extension。每个 Kernel 需含多 shape/dtype/边界正确性测试、与 PyTorch/cuBLAS 数值对照、预热后稳定计时、明确输入规模与硬件环境，以及适用的 Nsight Systems / Nsight Compute 分析。
