@@ -74,12 +74,12 @@
   * 先用真实 API、固定初始状态和短任务完成单次 Episode，暂不扩充复杂场景或宣称具备完整长期规划能力。
 * **核心仓库**：
 
-| 仓库                                                                   | 定位                | 建议使用方式                                                              |
-| -------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------- |
-| [BalatroEval](https://github.com/ChzhanYeb/BalatroEval)              | 当前主项目             | 继续在现有代码上推进，不重建框架。优先检查 MCP stdio 通信、工具 schema、Agent host 配置、超时与错误处理。 |
+| 仓库                                                                     | 定位                | 建议使用方式                                                              |
+| ---------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------- |
+| [BalatroEval](https://github.com/ChzhanYeb/BalatroEval)                | 当前主项目             | 继续在现有代码上推进，不重建框架。优先检查 MCP stdio 通信、工具 schema、Agent host 配置、超时与错误处理。 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 官方 MCP Python SDK | 对照官方 server/client 示例，重点核对 stdio 生命周期、工具注册、参数 schema、异常返回和协议版本。     |
-| [MCP Servers](https://github.com/modelcontextprotocol/servers)       | 官方参考服务器集合         | 只挑一个简单 server 看目录组织、工具定义和运行方式；不要把所有 server 都部署。                     |
-| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)       | LLM 评价框架          | 作为后续评价任务、Solver、Tool、Scorer 设计的参考；当前不必迁移 BalatroEval 架构。            |
+| [MCP Servers](https://github.com/modelcontextprotocol/servers)         | 官方参考服务器集合         | 只挑一个简单 server 看目录组织、工具定义和运行方式；不要把所有 server 都部署。                     |
+| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)         | LLM 评价框架          | 作为后续评价任务、Solver、Tool、Scorer 设计的参考；当前不必迁移 BalatroEval 架构。            |
 
 * **辅助教程映射（Runoob，遇问题查漏补缺）**：
 
