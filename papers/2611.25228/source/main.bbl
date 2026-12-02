@@ -1,0 +1,276 @@
+\begin{thebibliography}{45}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Anthropic}(2026)]{anthropic2026claudeopus46}
+{Anthropic}.
+\newblock {Claude} {Opus} 4.6 system card.
+\newblock \url{https://www.anthropic.com/claude-opus-4-6-system-card}, 2026.
+\newblock URL \url{https://www.anthropic.com/claude-opus-4-6-system-card}.
+
+\bibitem[Arora et~al.(2025)Arora, Wei, Hicks, Bowman, Qui{\~n}onero-Candela, Tsimpourlas, Sharman, Shah, Vallone, Beutel, Heidecke, and Singhal]{arora2025healthbench}
+R.~K. Arora, J.~Wei, R.~S. Hicks, P.~Bowman, J.~Qui{\~n}onero-Candela, F.~Tsimpourlas, M.~Sharman, M.~Shah, A.~Vallone, A.~Beutel, J.~Heidecke, and K.~Singhal.
+\newblock {HealthBench}: Evaluating large language models towards improved human health.
+\newblock \emph{arXiv preprint arXiv:2505.08775}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.08775}.
+
+\bibitem[{Artificial Analysis}(2025)]{artificialanalysis2025stirrup}
+{Artificial Analysis}.
+\newblock {Stirrup}: The lightweight framework for building agents.
+\newblock \url{https://github.com/ArtificialAnalysis/Stirrup}, 2025.
+\newblock URL \url{https://github.com/ArtificialAnalysis/Stirrup}.
+
+\bibitem[Bai et~al.(2025)Bai, Cai, Chen, Chen, et~al.]{bai2025qwen3vl}
+S.~Bai, Y.~Cai, R.~Chen, K.~Chen, et~al.
+\newblock {Qwen3-VL} technical report.
+\newblock \emph{arXiv preprint arXiv:2511.21631}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.21631}.
+
+\bibitem[Chen et~al.(2024{\natexlab{a}})Chen, Chen, Zhang, Wang, Liu, Zhou, Zhang, Zhou, Wan, and Sun]{chen2024mllmasajudge}
+D.~Chen, R.~Chen, S.~Zhang, Y.~Wang, Y.~Liu, H.~Zhou, Q.~Zhang, P.~Zhou, Y.~Wan, and L.~Sun.
+\newblock {MLLM}-as-a-judge: Assessing multimodal {LLM}-as-a-judge with vision-language benchmark.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning (ICML)}, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2402.04788}.
+
+\bibitem[Chen et~al.(2024{\natexlab{b}})Chen, Li, Dong, Zhang, Zang, Chen, Duan, Wang, Qiao, and Lin]{chen2024mmstar}
+L.~Chen, J.~Li, X.~Dong, P.~Zhang, Y.~Zang, Z.~Chen, H.~Duan, J.~Wang, Y.~Qiao, and D.~Lin.
+\newblock Are we on the right way for evaluating large vision-language models?
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2403.20330}.
+
+\bibitem[Cohen(1960)]{cohen1960coefficient}
+J.~Cohen.
+\newblock A coefficient of agreement for nominal scales.
+\newblock \emph{Educational and Psychological Measurement}, 20\penalty0 (1):\penalty0 37--46, 1960.
+
+\bibitem[Fleiss(1971)]{fleiss1971measuring}
+J.~L. Fleiss.
+\newblock Measuring nominal scale agreement among many raters.
+\newblock \emph{Psychological Bulletin}, 76\penalty0 (5):\penalty0 378--382, 1971.
+
+\bibitem[Fu et~al.(2024)Fu, Hu, Li, Feng, Wang, Lin, Roth, Smith, Ma, and Krishna]{fu2024blink}
+X.~Fu, Y.~Hu, B.~Li, Y.~Feng, H.~Wang, X.~Lin, D.~Roth, N.~A. Smith, W.-C. Ma, and R.~Krishna.
+\newblock {BLINK}: Multimodal large language models can see but not perceive.
+\newblock In \emph{European Conference on Computer Vision (ECCV)}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.12390}.
+
+\bibitem[Garre et~al.(2026)Garre, Ritchie, Mehta, and Chen]{garre2026gdppdf}
+S.~Garre, E.~Ritchie, S.~Mehta, and E.~Chen.
+\newblock {GDP.pdf}: Benchmarking grounded multimodal reasoning over professional {PDF} documents.
+\newblock \emph{arXiv preprint arXiv:2607.11192}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.11192}.
+
+\bibitem[{Google DeepMind}(2025)]{deepmind2025gemini3}
+{Google DeepMind}.
+\newblock {Gemini} 3 {Pro} model card.
+\newblock \url{https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf}, 2025.
+\newblock URL \url{https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf}.
+
+\bibitem[{Google DeepMind}(2026)]{google2026agenticvision}
+{Google DeepMind}.
+\newblock Introducing agentic vision in {Gemini} 3 {Flash}.
+\newblock \url{https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash/}, 2026.
+\newblock URL \url{https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash/}.
+
+\bibitem[Jimenez et~al.(2024)Jimenez, Yang, Wettig, Yao, Pei, Press, and Narasimhan]{jimenez2024swebench}
+C.~E. Jimenez, J.~Yang, A.~Wettig, S.~Yao, K.~Pei, O.~Press, and K.~Narasimhan.
+\newblock {SWE-bench}: Can language models resolve real-world {GitHub} issues?
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2310.06770}.
+
+\bibitem[Li et~al.(2025{\natexlab{a}})Li, Meng, Lin, Luo, Tian, Ma, Huang, and Chua]{li2025screenspotpro}
+K.~Li, Z.~Meng, H.~Lin, Z.~Luo, Y.~Tian, J.~Ma, Z.~Huang, and T.-S. Chua.
+\newblock {ScreenSpot-Pro}: {GUI} grounding for professional high-resolution computer use.
+\newblock \emph{arXiv preprint arXiv:2504.07981}, 2025{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2504.07981}.
+
+\bibitem[Li et~al.(2025{\natexlab{b}})Li, Bu, Wang, Liu, Dong, He, Lu, Zhang, Jing, Li, et~al.]{li2025mmbrowsecomp}
+S.~Li, X.~Bu, W.~Wang, J.~Liu, J.~Dong, H.~He, H.~Lu, H.~Zhang, C.~Jing, Z.~Li, et~al.
+\newblock {MM-BrowseComp}: A comprehensive benchmark for multimodal browsing agents.
+\newblock \emph{arXiv preprint arXiv:2508.13186}, 2025{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2508.13186}.
+
+\bibitem[Ma et~al.(2024{\natexlab{a}})Ma, Zang, Chen, Chen, Jiao, Li, Lu, Liu, Ma, Dong, Zhang, Pan, Jiang, Wang, Cao, and Sun]{ma2024mmlongbenchdoc}
+Y.~Ma, Y.~Zang, L.~Chen, M.~Chen, Y.~Jiao, X.~Li, X.~Lu, Z.~Liu, Y.~Ma, X.~Dong, P.~Zhang, L.~Pan, Y.-G. Jiang, J.~Wang, Y.~Cao, and A.~Sun.
+\newblock {MMLongBench-Doc}: Benchmarking long-context document understanding with visualizations.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2407.01523}.
+
+\bibitem[Ma et~al.(2024{\natexlab{b}})Ma, Zhang, Zhang, Yu, Zhang, Zhang, Luo, Wang, and Tang]{ma2024spreadsheetbench}
+Z.~Ma, B.~Zhang, J.~Zhang, J.~Yu, X.~Zhang, X.~Zhang, S.~Luo, X.~Wang, and J.~Tang.
+\newblock {SpreadsheetBench}: Towards challenging real world spreadsheet manipulation.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2406.14991}.
+
+\bibitem[Masry et~al.(2022)Masry, Do, Tan, Joty, and Hoque]{masry2022chartqa}
+A.~Masry, X.~L. Do, J.~Q. Tan, S.~Joty, and E.~Hoque.
+\newblock {ChartQA}: A benchmark for question answering about charts with visual and logical reasoning.
+\newblock In \emph{Findings of the Association for Computational Linguistics (ACL)}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2203.10244}.
+
+\bibitem[Mathew et~al.(2021)Mathew, Karatzas, and Jawahar]{mathew2021docvqa}
+M.~Mathew, D.~Karatzas, and C.~V. Jawahar.
+\newblock {DocVQA}: A dataset for {VQA} on document images.
+\newblock In \emph{Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)}, pages 2200--2209, 2021.
+\newblock URL \url{https://arxiv.org/abs/2007.00398}.
+
+\bibitem[Merrill et~al.(2026)Merrill, Shaw, et~al.]{merrill2026terminalbench}
+M.~A. Merrill, A.~G. Shaw, et~al.
+\newblock {Terminal-Bench}: Benchmarking agents on hard, realistic tasks in command line interfaces.
+\newblock \emph{arXiv preprint arXiv:2601.11868}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.11868}.
+
+\bibitem[{Meta AI}(2025)]{meta2025llama4}
+{Meta AI}.
+\newblock The {Llama} 4 herd: The beginning of a new era of natively multimodal {AI} innovation.
+\newblock \url{https://ai.meta.com/blog/llama-4-scout-maverick-behemoth/}, 2025.
+\newblock URL \url{https://ai.meta.com/blog/llama-4-scout-maverick-behemoth/}.
+
+\bibitem[{Meta AI}(2026)]{meta2026muse}
+{Meta AI}.
+\newblock Introducing {Muse Spark}: Scaling towards personal superintelligence.
+\newblock \url{https://ai.meta.com/blog/introducing-muse-spark-scaling-towards-personal-superintelligence/}, 2026.
+\newblock URL \url{https://ai.meta.com/blog/introducing-muse-spark-scaling-towards-personal-superintelligence/}.
+
+\bibitem[Mialon et~al.(2024)Mialon, Fourrier, Swift, Wolf, LeCun, and Scialom]{mialon2024gaia}
+G.~Mialon, C.~Fourrier, C.~Swift, T.~Wolf, Y.~LeCun, and T.~Scialom.
+\newblock {GAIA}: A benchmark for general {AI} assistants.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2311.12983}.
+
+\bibitem[{OpenAI}(2025)]{openai2025o3}
+{OpenAI}.
+\newblock {OpenAI} o3 and o4-mini system card.
+\newblock \url{https://openai.com/index/o3-o4-mini-system-card/}, 2025.
+\newblock URL \url{https://openai.com/index/o3-o4-mini-system-card/}.
+
+\bibitem[{OpenAI}(2026)]{openai2026gpt5}
+{OpenAI}.
+\newblock {OpenAI} {GPT-5} system card.
+\newblock \emph{arXiv preprint arXiv:2601.03267}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.03267}.
+
+\bibitem[Patwardhan et~al.(2025)Patwardhan, Dias, Proehl, Kim, Wang, Watkins, Fishman, Aljubeh, Thacker, Fauconnet, Kim, Chao, Miserendino, Chabot, Li, Sharman, Barr, Glaese, and Tworek]{patwardhan2025gdpval}
+T.~Patwardhan, R.~Dias, E.~Proehl, G.~Kim, M.~Wang, O.~Watkins, S.~P. Fishman, M.~Aljubeh, P.~Thacker, L.~Fauconnet, N.~S. Kim, P.~Chao, S.~Miserendino, G.~Chabot, D.~Li, M.~Sharman, A.~Barr, A.~Glaese, and J.~Tworek.
+\newblock {GDPval}: Evaluating {AI} model performance on real-world economically valuable tasks.
+\newblock \emph{arXiv preprint arXiv:2510.04374}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2510.04374}.
+
+\bibitem[Rahmanzadehgervi et~al.(2024)Rahmanzadehgervi, Bolton, Taesiri, and Nguyen]{rahmanzadehgervi2024vlmsareblind}
+P.~Rahmanzadehgervi, L.~Bolton, M.~R. Taesiri, and A.~T. Nguyen.
+\newblock Vision language models are blind.
+\newblock In \emph{Proceedings of the Asian Conference on Computer Vision (ACCV)}, pages 18--34, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.06581}.
+
+\bibitem[Starace et~al.(2025)Starace, Jaffe, Sherburn, Aung, Chan, Maksin, Dias, Mays, Kinsella, Thompson, Heidecke, Glaese, and Patwardhan]{starace2025paperbench}
+G.~Starace, O.~Jaffe, D.~Sherburn, J.~Aung, J.~S. Chan, L.~Maksin, R.~Dias, E.~Mays, B.~Kinsella, W.~Thompson, J.~Heidecke, A.~Glaese, and T.~Patwardhan.
+\newblock {PaperBench}: Evaluating {AI}'s ability to replicate {AI} research.
+\newblock \emph{arXiv preprint arXiv:2504.01848}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.01848}.
+
+\bibitem[{Surge AI}(2026)]{surgeai2026gdpxlsx}
+{Surge AI}.
+\newblock {GDP.xlsx}: Can agents understand the spreadsheets that run the world?
+\newblock \url{https://huggingface.co/datasets/surgeai/GDP.xlsx}, 2026.
+\newblock URL \url{https://huggingface.co/datasets/surgeai/GDP.xlsx}.
+
+\bibitem[Vidgen et~al.(2025)Vidgen, Fennelly, Pinnix, Benchek, Foody, et~al.]{vidgen2025apex}
+B.~Vidgen, A.~Fennelly, E.~Pinnix, J.~Benchek, B.~Foody, et~al.
+\newblock The {AI} productivity index ({APEX}).
+\newblock \emph{arXiv preprint arXiv:2509.25721}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2509.25721}.
+
+\bibitem[Vidgen et~al.(2026)Vidgen, Mann, Fennelly, Stanly, Rothman, Burstein, Benchek, Ostrofsky, Ravichandran, Sur, Venugopal, Hsia, Robinson, Huang, Varones, Khan, Haines, Bridges, Boyle, Twist, Richards, Mahapatra, Foody, and Nitski]{vidgen2026apexagents}
+B.~Vidgen, A.~Mann, A.~Fennelly, J.~W. Stanly, L.~Rothman, M.~Burstein, J.~Benchek, D.~Ostrofsky, A.~Ravichandran, D.~Sur, N.~Venugopal, A.~Hsia, I.~Robinson, C.~Huang, O.~Varones, D.~Khan, M.~Haines, A.~Bridges, J.~Boyle, K.~Twist, Z.~Richards, C.~Mahapatra, B.~Foody, and O.~Nitski.
+\newblock {APEX-Agents}.
+\newblock \emph{arXiv preprint arXiv:2601.14242}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.14242}.
+
+\bibitem[Vo et~al.(2025)Vo, Nguyen, Taesiri, Dang, Nguyen, and Kim]{vo2025vlmsarebiased}
+A.~Vo, K.-N. Nguyen, M.~R. Taesiri, V.~T. Dang, A.~T. Nguyen, and D.~Kim.
+\newblock Vision language models are biased.
+\newblock \emph{arXiv preprint arXiv:2505.23941}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.23941}.
+
+\bibitem[Wang et~al.(2024{\natexlab{a}})Wang, Chen, Yuan, Zhang, Li, Peng, and Ji]{wang2024codeact}
+X.~Wang, Y.~Chen, L.~Yuan, Y.~Zhang, Y.~Li, H.~Peng, and H.~Ji.
+\newblock Executable code actions elicit better {LLM} agents.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning (ICML)}, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2402.01030}.
+
+\bibitem[Wang et~al.(2024{\natexlab{b}})Wang, Cui, Zhong, Zhang, Yin, Lin, and Shang]{wang2024officebench}
+Z.~Wang, Y.~Cui, L.~Zhong, Z.~Zhang, D.~Yin, B.~Y. Lin, and J.~Shang.
+\newblock {OfficeBench}: Benchmarking language agents across multiple applications for office automation.
+\newblock \emph{arXiv preprint arXiv:2407.19056}, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2407.19056}.
+
+\bibitem[Wang et~al.(2024{\natexlab{c}})Wang, Xia, He, Chen, Liu, Zhu, Liang, Wu, Liu, Malladi, Chevalier, Arora, and Chen]{wang2024charxiv}
+Z.~Wang, M.~Xia, L.~He, H.~Chen, Y.~Liu, R.~Zhu, K.~Liang, X.~Wu, H.~Liu, S.~Malladi, A.~Chevalier, S.~Arora, and D.~Chen.
+\newblock {CharXiv}: Charting gaps in realistic chart understanding in multimodal {LLMs}.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2406.18521}.
+
+\bibitem[Wei et~al.(2025)Wei, Sun, Papay, McKinney, Han, Fulford, Chung, Passos, Fedus, and Glaese]{wei2025browsecomp}
+J.~Wei, Z.~Sun, S.~Papay, S.~McKinney, J.~Han, I.~Fulford, H.~W. Chung, A.~T. Passos, W.~Fedus, and A.~Glaese.
+\newblock {BrowseComp}: A simple yet challenging benchmark for browsing agents.
+\newblock \emph{arXiv preprint arXiv:2504.12516}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.12516}.
+
+\bibitem[Xie et~al.(2024)Xie, Zhang, Chen, Li, Zhao, Cao, Hua, Cheng, Shin, Lei, Liu, Xu, Zhou, Savarese, Xiong, Zhong, and Yu]{xie2024osworld}
+T.~Xie, D.~Zhang, J.~Chen, X.~Li, S.~Zhao, R.~Cao, T.~J. Hua, Z.~Cheng, D.~Shin, F.~Lei, Y.~Liu, Y.~Xu, S.~Zhou, S.~Savarese, C.~Xiong, V.~Zhong, and T.~Yu.
+\newblock {OSWorld}: Benchmarking multimodal agents for open-ended tasks in real computer environments.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.07972}.
+
+\bibitem[Xu et~al.(2024)Xu, Song, Li, Tang, Jain, Bao, Wang, Zhou, Guo, Cao, Yang, Lu, Martin, Su, Maben, Mehta, Chi, Jang, Xie, Zhou, and Neubig]{xu2024theagentcompany}
+F.~F. Xu, Y.~Song, B.~Li, Y.~Tang, K.~Jain, M.~Bao, Z.~Z. Wang, X.~Zhou, Z.~Guo, M.~Cao, M.~Yang, H.~Y. Lu, A.~Martin, Z.~Su, L.~Maben, R.~Mehta, W.~Chi, L.~Jang, Y.~Xie, S.~Zhou, and G.~Neubig.
+\newblock {TheAgentCompany}: Benchmarking {LLM} agents on consequential real world tasks.
+\newblock \emph{arXiv preprint arXiv:2412.14161}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.14161}.
+
+\bibitem[Yang et~al.(2025)Yang, Jimenez, Zhang, Lieret, Yang, Wu, Press, Muennighoff, Synnaeve, Narasimhan, Yang, Wang, and Press]{yang2025swebenchmultimodal}
+J.~Yang, C.~E. Jimenez, A.~L. Zhang, K.~Lieret, J.~Yang, X.~Wu, O.~Press, N.~Muennighoff, G.~Synnaeve, K.~R. Narasimhan, D.~Yang, S.~I. Wang, and O.~Press.
+\newblock {SWE-bench Multimodal}: Do {AI} systems generalize to visual software domains?
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2410.03859}.
+
+\bibitem[Yue et~al.(2024{\natexlab{a}})Yue, Ni, Zhang, Zheng, Liu, Zhang, Stevens, Jiang, Ren, Sun, Wei, Yu, Yuan, Sun, Yin, Zheng, Yang, Liu, Huang, Sun, Su, and Chen]{yue2024mmmu}
+X.~Yue, Y.~Ni, K.~Zhang, T.~Zheng, R.~Liu, G.~Zhang, S.~Stevens, D.~Jiang, W.~Ren, Y.~Sun, C.~Wei, B.~Yu, R.~Yuan, R.~Sun, M.~Yin, B.~Zheng, Z.~Yang, Y.~Liu, W.~Huang, H.~Sun, Y.~Su, and W.~Chen.
+\newblock {MMMU}: A massive multi-discipline multimodal understanding and reasoning benchmark for expert {AGI}.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 2024{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2311.16502}.
+
+\bibitem[Yue et~al.(2024{\natexlab{b}})Yue, Zheng, Ni, Wang, Zhang, Tong, Sun, Yu, Zhang, Sun, Su, Chen, and Neubig]{yue2024mmmupro}
+X.~Yue, T.~Zheng, Y.~Ni, Y.~Wang, K.~Zhang, S.~Tong, Y.~Sun, B.~Yu, G.~Zhang, H.~Sun, Y.~Su, W.~Chen, and G.~Neubig.
+\newblock {MMMU-Pro}: A more robust multi-discipline multimodal understanding benchmark.
+\newblock \emph{arXiv preprint arXiv:2409.02813}, 2024{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2409.02813}.
+
+\bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li, Li, Xing, Zhang, Gonzalez, and Stoica]{zheng2023mtbench}
+L.~Zheng, W.-L. Chiang, Y.~Sheng, S.~Zhuang, Z.~Wu, Y.~Zhuang, Z.~Lin, Z.~Li, D.~Li, E.~P. Xing, H.~Zhang, J.~E. Gonzalez, and I.~Stoica.
+\newblock Judging {LLM}-as-a-judge with {MT-Bench} and {Chatbot Arena}.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2306.05685}.
+
+\bibitem[Zhu et~al.(2025)Zhu, Wang, Chen, Liu, Ye, Gu, Duan, Tian, Su, Shao, Gao, Cui, Cao, Liu, Xu, Li, Wang, Lv, Chen, Li, He, Jiang, Luo, Wang, He, Shi, Zhang, Shao, He, Xiong, Qu, Sun, Jiao, Wu, Zhang, Deng, Ge, Chen, Wang, Dou, Lu, Zhu, Lu, Lin, Qiao, Dai, and Wang]{zhu2025internvl3}
+J.~Zhu, W.~Wang, Z.~Chen, Z.~Liu, S.~Ye, L.~Gu, Y.~Duan, H.~Tian, W.~Su, J.~Shao, Z.~Gao, E.~Cui, Y.~Cao, Y.~Liu, W.~Xu, H.~Li, J.~Wang, H.~Lv, D.~Chen, S.~Li, Y.~He, T.~Jiang, J.~Luo, Y.~Wang, C.~He, B.~Shi, X.~Zhang, W.~Shao, J.~He, Y.~Xiong, W.~Qu, P.~Sun, P.~Jiao, L.~Wu, K.~Zhang, H.~Deng, J.~Ge, K.~Chen, L.~Wang, M.~Dou, L.~Lu, X.~Zhu, T.~Lu, D.~Lin, Y.~Qiao, J.~Dai, and W.~Wang.
+\newblock {InternVL3}: Exploring advanced training and test-time recipes for open-source multimodal models.
+\newblock \emph{arXiv preprint arXiv:2504.10479}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.10479}.
+
+\bibitem[Zhu et~al.(2026)Zhu, Zhang, Ma, Zhang, Schoepf, Woloch, Wang, Yang, Jacob, Nagisetty, Chundru, Lin, Mateega, and Zhang]{zhu2026spreadsheetbench2}
+J.~Zhu, Y.~Zhang, Z.~Ma, B.~Zhang, A.~Schoepf, D.~Woloch, P.~Y. Wang, G.~R. Yang, S.~Jacob, S.~Nagisetty, A.~Chundru, J.~Lin, S.~Mateega, and J.~Zhang.
+\newblock {SpreadsheetBench} 2: Evaluating agents on end-to-end business spreadsheet workflows.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2606.29955}.
+
+\bibitem[Zhuge et~al.(2025)Zhuge, Zhao, Ashley, Wang, Khizbullin, Xiong, Liu, Chang, Krishnamoorthi, Tian, Shi, Chandra, and Schmidhuber]{zhuge2025agentasajudge}
+M.~Zhuge, C.~Zhao, D.~R. Ashley, W.~Wang, D.~Khizbullin, Y.~Xiong, Z.~Liu, E.~Chang, R.~Krishnamoorthi, Y.~Tian, Y.~Shi, V.~Chandra, and J.~Schmidhuber.
+\newblock {Agent-as-a-Judge}: Evaluate agents with agents.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine Learning (ICML)}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2410.10934}.
+
+\end{thebibliography}
