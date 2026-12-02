@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "mode": "sidebar",
+    "from": "layout.json",
+    "generatedAt": "2026-12-02T14:10:48.003Z",
+    "minScore": 0.3
+  },
+  "items": [
+    {
+      "id": "figure-1",
+      "stableKey": "p2:figure:Figure 1 Overview of the 10 economic sectors in MKA (200 tasks total, 20 per sec",
+      "kind": "image",
+      "section": "figure",
+      "page": 2,
+      "pageIndex": 1,
+      "bbox": {
+        "x": 0.10017973469847095,
+        "y": 0.16818480140522934,
+        "w": 0.800025478718563,
+        "h": 0.307878689075026
+      },
+      "score": 0.8969299793243408,
+      "title": "Figure 1 Overview of the 10 economic sectors in MKA (200 tasks total, 20 per sector), spanning blueprints, | schematics, financial charts, clinical records, contracts, geospatial maps, scientific plots, and interactive dashboards.",
+      "layoutRegionId": "ab2a4cbc-07ba-4ef3-affc-6ab2ae589cda"
+    },
+    {
+      "id": "figure-2",
+      "stableKey": "p4:figure:Figure 2 Distribution of the 1,459 input files across the 200 MKA tasks by forma",
+      "kind": "chart",
+      "section": "figure",
+      "page": 4,
+      "pageIndex": 3,
+      "bbox": {
+        "x": 0.10081973904626496,
+        "y": 0.16556998499781955,
+        "w": 0.7166608014495106,
+        "h": 0.2540240616243412
+      },
+      "score": 0.6552491188049316,
+      "title": "Figure 2 Distribution of the 1,459 input files across the 200 MKA tasks by format category. |",
+      "layoutRegionId": "0cf52a48-c200-4827-832b-9ab5a079a8c0"
+    },
+    {
+      "id": "figure-3",
+      "stableKey": "p5:figure:Figure 3 Distribution of primary deliverable formats across the 200 MKA tasks. |",
+      "kind": "chart",
+      "section": "figure",
+      "page": 5,
+      "pageIndex": 4,
+      "bbox": {
+        "x": 0.10048475673877322,
+        "y": 0.16351563007418163,
+        "w": 0.7197084402857858,
+        "h": 0.2562663424892833
+      },
+      "score": 0.8687132596969604,
+      "title": "Figure 3 Distribution of primary deliverable formats across the 200 MKA tasks. |",
+      "layoutRegionId": "2733a0b1-c65c-4048-ab81-2d198a8b40c2"
+    },
+    {
+      "id": "figure-4",
+      "stableKey": "p7:figure:Figure 4 Three example tasks from the open MKA-Showcase split. Each card shows t",
+      "kind": "image",
+      "section": "figure",
+      "page": 7,
+      "pageIndex": 6,
+      "bbox": {
+        "x": 0.09955066517558446,
+        "y": 0.10126481769770172,
+        "w": 0.8009067858896968,
+        "h": 0.38732320282634813
+      },
+      "score": 0.8260880708694458,
+      "title": "Figure 4 Three example tasks from the open MKA-Showcase split. Each card shows the sector and | expert role, a summary of the prompt, three of the task’s input files, a preview of the human golden deliverable, and the number of rubric criteria with one example criterion: a department staffing feeder audit (workforce planning analyst), a council rooftop solar screening (GIS analyst), and a nonlinear dynamics lab deck (mechanical engineering instructor).",
+      "layoutRegionId": "4258d739-e1cf-4d5c-b42e-323be43aadaf"
+    },
+    {
+      "id": "figure-5",
+      "stableKey": "p9:figure:Figure 5 Pairwise criterion agreement with human domain raters (error bars: 95% ",
+      "kind": "chart",
+      "section": "figure",
+      "page": 9,
+      "pageIndex": 8,
+      "bbox": {
+        "x": 0.09990316754524493,
+        "y": 0.10923653826860803,
+        "w": 0.7992308814419506,
+        "h": 0.2536274327801412
+      },
+      "score": 0.9357441067695618,
+      "title": "Figure 5 Pairwise criterion agreement with human domain raters (error bars: 95% task-level bootstrap | 𝐴 HA CIs). The Agentic Autorater reaches 96.2% agreement ( ), matching 96.4% of the 99.8% inter-human ceiling ( 𝐴 HH ).",
+      "layoutRegionId": "36da6f10-b88c-447f-ac5a-ed15c5b3b444"
+    },
+    {
+      "id": "figure-6",
+      "stableKey": "p12:figure:Figure 6 Deliverable quality across rubric splits ( a ; task-level means) and me",
+      "kind": "chart",
+      "section": "figure",
+      "page": 12,
+      "pageIndex": 11,
+      "bbox": {
+        "x": 0.10021728592495474,
+        "y": 0.12962165524444216,
+        "w": 0.7993486726314055,
+        "h": 0.3909650607799974
+      },
+      "score": 0.9278538227081299,
+      "title": "Figure 6 Deliverable quality across rubric splits ( a ; task-level means) and mean total tokens, output | tokens and model turns per task ( b – d ; multipliers relative to Gemini 4 Carbon).",
+      "layoutRegionId": "6e3038bd-7cb9-46c2-8181-d574d9b5834d"
+    },
+    {
+      "id": "figure-7",
+      "stableKey": "p13:figure:Figure 7 Deliverable quality (Climb-WSR) versus mean total tokens per task acros",
+      "kind": "chart",
+      "section": "figure",
+      "page": 13,
+      "pageIndex": 12,
+      "bbox": {
+        "x": 0.1004360592935788,
+        "y": 0.1049899647184902,
+        "w": 0.7991333840575966,
+        "h": 0.2802384618908662
+      },
+      "score": 0.9321390390396118,
+      "title": "Figure 7 Deliverable quality (Climb-WSR) versus mean total tokens per task across MKA tasks (upper-left | is better). GPT-6 Astra, Gemini 4 Carbon and Claude Fable 5.2 trace the token Pareto frontier, with Gemini 4 Carbon using fewer tokens than Claude Opus 5.5 at similar quality, and sitting at the knee before Fable 5.2’s 5 . 74 token jump. ×",
+      "layoutRegionId": "47aa8259-45cf-4064-bd8e-06096be779c7"
+    },
+    {
+      "id": "figure-8",
+      "stableKey": "p24:figure:Figure 8 Case Study 1: the workaround recovers most of the score at 2–5 the comp",
+      "kind": "image",
+      "section": "figure",
+      "page": 24,
+      "pageIndex": 23,
+      "bbox": {
+        "x": 0.10014021686903074,
+        "y": 0.48080437087106587,
+        "w": 0.8004500663750918,
+        "h": 0.22376314647973572
+      },
+      "score": 0.9272799491882324,
+      "title": "Figure 8 Case Study 1: the workaround recovers most of the score at 2–5 the compute. (a) | × The CAD drawing as the agent w/ view_image sees it. (b) The Braille render that the agent w/o view_image printed from code_exec , cropped to the same region. Red rings mark the geometric features that the manufacturability judgment depends on. With view_image , the agent catches both in 3/3 runs, while w/o view_image catches them in 1/2.",
+      "layoutRegionId": "52df2e27-7bb6-4354-9e49-22b9f5c93b71"
+    },
+    {
+      "id": "figure-9",
+      "stableKey": "p25:figure:Figure 9 Case Study 2: the workaround fails outright despite 2–4 the compute. (a",
+      "kind": "image",
+      "section": "figure",
+      "page": 25,
+      "pageIndex": 24,
+      "bbox": {
+        "x": 0.09903332688646291,
+        "y": 0.19399497061613902,
+        "w": 0.8017659415526114,
+        "h": 0.28078152618045765
+      },
+      "score": 0.9507302045822144,
+      "title": "Figure 9 Case Study 2: the workaround fails outright despite 2–4 the compute. (a) A site photo | × from the inspection report. The red ring marks the region that holds the visual evidence the task asks for. (b) The ASCII luminance render that the agent w/o view_image printed for the same photo. The evidence is present in the render as a dark cluster, but the agent does not recognize it. The agent w/ view_image identifies it in every run. The agent w/o view_image misses it in all runs, and Climb-WSR drops from 86.7 to 14.3.",
+      "layoutRegionId": "c4522a3b-2902-439b-89c8-d7b84068412a"
+    },
+    {
+      "id": "table-1",
+      "stableKey": "p3:table:Table 1 Comparison of MKA against representative frontier benchmarks across mult",
+      "kind": "table",
+      "section": "table",
+      "page": 3,
+      "pageIndex": 2,
+      "bbox": {
+        "x": 0.1005338449422098,
+        "y": 0.10034843861631995,
+        "w": 0.7985736581080107,
+        "h": 0.27652172351393167
+      },
+      "score": 0.9640941619873047,
+      "title": "Table 1 Comparison of MKA against representative frontier benchmarks across multimodal, browsing, | GUI, tabular, and professional knowledge-work evaluations.",
+      "layoutRegionId": "de92ed88-1254-463e-a655-d8b18b00f843"
+    },
+    {
+      "id": "table-2",
+      "stableKey": "p10:table:Table 2 Decomposition of the 3.8% per-criterion autorater error rate against the",
+      "kind": "table",
+      "section": "table",
+      "page": 10,
+      "pageIndex": 9,
+      "bbox": {
+        "x": 0.10065120693818548,
+        "y": 0.1004119474361175,
+        "w": 0.7984672629663064,
+        "h": 0.1351373450489905
+      },
+      "score": 0.8171186447143555,
+      "title": "Table 2 Decomposition of the 3.8% per-criterion autorater error rate against the human majority | verdict (95% task-level bootstrap CIs). Conditional rates normalize by the human-failed (34.2%) and human-passed (65.8%) base rates.",
+      "layoutRegionId": "a8036918-99c1-460f-9200-e001723c8ab7"
+    },
+    {
+      "id": "table-3",
+      "stableKey": "p11:table:Table 3 Deliverable quality on MKA (task-level means 95% CI, %). | ±",
+      "kind": "table",
+      "section": "table",
+      "page": 11,
+      "pageIndex": 10,
+      "bbox": {
+        "x": 0.10114142276177777,
+        "y": 0.36972237992456575,
+        "w": 0.6549587618093548,
+        "h": 0.1128401586392147
+      },
+      "score": 0.9340225458145142,
+      "title": "Table 3 Deliverable quality on MKA (task-level means 95% CI, %). | ±",
+      "layoutRegionId": "084fa139-9597-4383-ae54-e19080625d2c"
+    },
+    {
+      "id": "table-4",
+      "stableKey": "p11:table:Table 4 Mean per-task token usage, agent turns, runtime and list-price API cost ",
+      "kind": "table",
+      "section": "table",
+      "page": 11,
+      "pageIndex": 10,
+      "bbox": {
+        "x": 0.10037433870893682,
+        "y": 0.49758700916716153,
+        "w": 0.7989412270905488,
+        "h": 0.129842146558603
+      },
+      "score": 0.9433619976043701,
+      "title": "Table 4 Mean per-task token usage, agent turns, runtime and list-price API cost (with prompt caching) | on MKA. Output tokens sum reasoning and answer tokens for every model.",
+      "layoutRegionId": "0959d8b3-3542-4b53-a796-9871aa764c5c"
+    },
+    {
+      "id": "table-5",
+      "stableKey": "p13:table:Table 5 Tool ablation (w/ vs. w/o view_image ) for Gemini 4 Carbon on MKA and GD",
+      "kind": "table",
+      "section": "table",
+      "page": 13,
+      "pageIndex": 12,
+      "bbox": {
+        "x": 0.10053053310596072,
+        "y": 0.39788245701733227,
+        "w": 0.7989212471732164,
+        "h": 0.13705944505270184
+      },
+      "score": 0.9336673021316528,
+      "title": "Table 5 Tool ablation (w/ vs. w/o view_image ) for Gemini 4 Carbon on MKA and GDPval. Removing | view_image leaves GDPval unchanged in both quality and cost, whereas MKA suffers a significant Climb-WSR drop alongside steep token and turn inflation.",
+      "layoutRegionId": "037c6169-a284-42b0-9249-b7ac35a6aa6d"
+    },
+    {
+      "id": "table-p24-0113_0239_0773_0117",
+      "stableKey": "p24:table:0.113_0.239_0.773_0.117",
+      "kind": "table",
+      "section": "table",
+      "page": 24,
+      "pageIndex": 23,
+      "bbox": {
+        "x": 0.11253577295618834,
+        "y": 0.23902940183807156,
+        "w": 0.7732489495393511,
+        "h": 0.11745121246845308
+      },
+      "score": 0.9531090259552002,
+      "layoutRegionId": "5121c10b-10f4-477c-b406-7313d37c35a1"
+    },
+    {
+      "id": "formula-p9-0391_0473_0507_0020",
+      "stableKey": "p9:formula:0.391_0.473_0.507_0.020",
+      "kind": "formula",
+      "section": "formula",
+      "page": 9,
+      "pageIndex": 8,
+      "bbox": {
+        "x": 0.3906220276750105,
+        "y": 0.4730740726135689,
+        "w": 0.5072308467477433,
+        "h": 0.019704243349632555
+      },
+      "score": 0.8662997484207153,
+      "layoutRegionId": "6f4a6acf-4b1d-44ec-ae22-cecfab26307f"
+    }
+  ]
+}
