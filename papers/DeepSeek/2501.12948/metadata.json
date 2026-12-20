@@ -1,0 +1,1240 @@
+{
+  "path": "papers/DeepSeek/2501.12948",
+  "id": "2501.12948",
+  "type": "arxiv",
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "authors": [
+    "DeepSeek-AI",
+    "Daya Guo",
+    "Dejian Yang",
+    "Haowei Zhang",
+    "Junxiao Song",
+    "Peiyi Wang",
+    "Qihao Zhu",
+    "Runxin Xu",
+    "Ruoyu Zhang",
+    "Shirong Ma",
+    "Xiao Bi",
+    "Xiaokang Zhang",
+    "Xingkai Yu",
+    "Yu Wu",
+    "Z. F. Wu",
+    "Zhibin Gou",
+    "Zhihong Shao",
+    "Zhuoshu Li",
+    "Ziyi Gao",
+    "Aixin Liu",
+    "Bing Xue",
+    "Bingxuan Wang",
+    "Bochao Wu",
+    "Bei Feng",
+    "Chengda Lu",
+    "Chenggang Zhao",
+    "Chengqi Deng",
+    "Chenyu Zhang",
+    "Chong Ruan",
+    "Damai Dai",
+    "Deli Chen",
+    "Dongjie Ji",
+    "Erhang Li",
+    "Fangyun Lin",
+    "Fucong Dai",
+    "Fuli Luo",
+    "Guangbo Hao",
+    "Guanting Chen",
+    "Guowei Li",
+    "H. Zhang",
+    "Han Bao",
+    "Hanwei Xu",
+    "Haocheng Wang",
+    "Honghui Ding",
+    "Huajian Xin",
+    "Huazuo Gao",
+    "Hui Qu",
+    "Hui Li",
+    "Jianzhong Guo",
+    "Jiashi Li",
+    "Jiawei Wang",
+    "Jingchang Chen",
+    "Jingyang Yuan",
+    "Junjie Qiu",
+    "Junlong Li",
+    "J. L. Cai",
+    "Jiaqi Ni",
+    "Jian Liang",
+    "Jin Chen",
+    "Kai Dong",
+    "Kai Hu",
+    "Kaige Gao",
+    "Kang Guan",
+    "Kexin Huang",
+    "Kuai Yu",
+    "Lean Wang",
+    "Lecong Zhang",
+    "Liang Zhao",
+    "Litong Wang",
+    "Liyue Zhang",
+    "Lei Xu",
+    "Leyi Xia",
+    "Mingchuan Zhang",
+    "Minghua Zhang",
+    "Minghui Tang",
+    "Meng Li",
+    "Miaojun Wang",
+    "Mingming Li",
+    "Ning Tian",
+    "Panpan Huang",
+    "Peng Zhang",
+    "Qiancheng Wang",
+    "Qinyu Chen",
+    "Qiushi Du",
+    "Ruiqi Ge",
+    "Ruisong Zhang",
+    "Ruizhe Pan",
+    "Runji Wang",
+    "R. J. Chen",
+    "R. L. Jin",
+    "Ruyi Chen",
+    "Shanghao Lu",
+    "Shangyan Zhou",
+    "Shanhuang Chen",
+    "Shengfeng Ye",
+    "Shiyu Wang",
+    "Shuiping Yu",
+    "Shunfeng Zhou",
+    "Shuting Pan",
+    "S. S. Li",
+    "Shuang Zhou",
+    "Shaoqing Wu",
+    "Shengfeng Ye",
+    "Tao Yun",
+    "Tian Pei",
+    "Tianyu Sun",
+    "T. Wang",
+    "Wangding Zeng",
+    "Wanjia Zhao",
+    "Wen Liu",
+    "Wenfeng Liang",
+    "Wenjun Gao",
+    "Wenqin Yu",
+    "Wentao Zhang",
+    "W. L. Xiao",
+    "Wei An",
+    "Xiaodong Liu",
+    "Xiaohan Wang",
+    "Xiaokang Chen",
+    "Xiaotao Nie",
+    "Xin Cheng",
+    "Xin Liu",
+    "Xin Xie",
+    "Xingchao Liu",
+    "Xinyu Yang",
+    "Xinyuan Li",
+    "Xuecheng Su",
+    "Xuheng Lin",
+    "X. Q. Li",
+    "Xiangyue Jin",
+    "Xiaojin Shen",
+    "Xiaosha Chen",
+    "Xiaowen Sun",
+    "Xiaoxiang Wang",
+    "Xinnan Song",
+    "Xinyi Zhou",
+    "Xianzu Wang",
+    "Xinxia Shan",
+    "Y. K. Li",
+    "Y. Q. Wang",
+    "Y. X. Wei",
+    "Yang Zhang",
+    "Yanhong Xu",
+    "Yao Li",
+    "Yao Zhao",
+    "Yaofeng Sun",
+    "Yaohui Wang",
+    "Yi Yu",
+    "Yichao Zhang",
+    "Yifan Shi",
+    "Yiliang Xiong",
+    "Ying He",
+    "Yishi Piao",
+    "Yisong Wang",
+    "Yixuan Tan",
+    "Yiyang Ma",
+    "Yiyuan Liu",
+    "Yongqiang Guo",
+    "Yuan Ou",
+    "Yuduan Wang",
+    "Yue Gong",
+    "Yuheng Zou",
+    "Yujia He",
+    "Yunfan Xiong",
+    "Yuxiang Luo",
+    "Yuxiang You",
+    "Yuxuan Liu",
+    "Yuyang Zhou",
+    "Y. X. Zhu",
+    "Yanhong Xu",
+    "Yanping Huang",
+    "Yaohui Li",
+    "Yi Zheng",
+    "Yuchen Zhu",
+    "Yunxian Ma",
+    "Ying Tang",
+    "Yukun Zha",
+    "Yuting Yan",
+    "Z. Z. Ren",
+    "Zehui Ren",
+    "Zhangli Sha",
+    "Zhe Fu",
+    "Zhean Xu",
+    "Zhenda Xie",
+    "Zhengyan Zhang",
+    "Zhewen Hao",
+    "Zhicheng Ma",
+    "Zhigang Yan",
+    "Zhiyu Wu",
+    "Zihui Gu",
+    "Zijia Zhu",
+    "Zijun Liu",
+    "Zilin Li",
+    "Ziwei Xie",
+    "Ziyang Song",
+    "Zizheng Pan",
+    "Zhen Huang",
+    "Zhipeng Xu",
+    "Zhongyu Zhang",
+    "Zhen Zhang"
+  ],
+  "creators": [
+    {
+      "name": "DeepSeek-AI",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Daya",
+      "lastName": "Guo",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Dejian",
+      "lastName": "Yang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Haowei",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Junxiao",
+      "lastName": "Song",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Peiyi",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Qihao",
+      "lastName": "Zhu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Runxin",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ruoyu",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shirong",
+      "lastName": "Ma",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiao",
+      "lastName": "Bi",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaokang",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xingkai",
+      "lastName": "Yu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yu",
+      "lastName": "Wu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Z. F.",
+      "lastName": "Wu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhibin",
+      "lastName": "Gou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhihong",
+      "lastName": "Shao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhuoshu",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ziyi",
+      "lastName": "Gao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Aixin",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Bing",
+      "lastName": "Xue",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Bingxuan",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Bochao",
+      "lastName": "Wu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Bei",
+      "lastName": "Feng",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Chengda",
+      "lastName": "Lu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Chenggang",
+      "lastName": "Zhao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Chengqi",
+      "lastName": "Deng",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Chenyu",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Chong",
+      "lastName": "Ruan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Damai",
+      "lastName": "Dai",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Deli",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Dongjie",
+      "lastName": "Ji",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Erhang",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Fangyun",
+      "lastName": "Lin",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Fucong",
+      "lastName": "Dai",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Fuli",
+      "lastName": "Luo",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Guangbo",
+      "lastName": "Hao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Guanting",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Guowei",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "H.",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Han",
+      "lastName": "Bao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Hanwei",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Haocheng",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Honghui",
+      "lastName": "Ding",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Huajian",
+      "lastName": "Xin",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Huazuo",
+      "lastName": "Gao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Hui",
+      "lastName": "Qu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Hui",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jianzhong",
+      "lastName": "Guo",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jiashi",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jiawei",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jingchang",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jingyang",
+      "lastName": "Yuan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Junjie",
+      "lastName": "Qiu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Junlong",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "J. L.",
+      "lastName": "Cai",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jiaqi",
+      "lastName": "Ni",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jian",
+      "lastName": "Liang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Jin",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kai",
+      "lastName": "Dong",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kai",
+      "lastName": "Hu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kaige",
+      "lastName": "Gao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kang",
+      "lastName": "Guan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kexin",
+      "lastName": "Huang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Kuai",
+      "lastName": "Yu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Lean",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Lecong",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Liang",
+      "lastName": "Zhao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Litong",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Liyue",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Lei",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Leyi",
+      "lastName": "Xia",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Mingchuan",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Minghua",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Minghui",
+      "lastName": "Tang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Meng",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Miaojun",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Mingming",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ning",
+      "lastName": "Tian",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Panpan",
+      "lastName": "Huang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Peng",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Qiancheng",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Qinyu",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Qiushi",
+      "lastName": "Du",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ruiqi",
+      "lastName": "Ge",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ruisong",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ruizhe",
+      "lastName": "Pan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Runji",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "R. J.",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "R. L.",
+      "lastName": "Jin",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ruyi",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shanghao",
+      "lastName": "Lu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shangyan",
+      "lastName": "Zhou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shanhuang",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shengfeng",
+      "lastName": "Ye",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shiyu",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shuiping",
+      "lastName": "Yu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shunfeng",
+      "lastName": "Zhou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shuting",
+      "lastName": "Pan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "S. S.",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shuang",
+      "lastName": "Zhou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shaoqing",
+      "lastName": "Wu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Shengfeng",
+      "lastName": "Ye",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Tao",
+      "lastName": "Yun",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Tian",
+      "lastName": "Pei",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Tianyu",
+      "lastName": "Sun",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "T.",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wangding",
+      "lastName": "Zeng",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wanjia",
+      "lastName": "Zhao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wen",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wenfeng",
+      "lastName": "Liang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wenjun",
+      "lastName": "Gao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wenqin",
+      "lastName": "Yu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wentao",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "W. L.",
+      "lastName": "Xiao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Wei",
+      "lastName": "An",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaodong",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaohan",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaokang",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaotao",
+      "lastName": "Nie",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xin",
+      "lastName": "Cheng",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xin",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xin",
+      "lastName": "Xie",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xingchao",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xinyu",
+      "lastName": "Yang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xinyuan",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xuecheng",
+      "lastName": "Su",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xuheng",
+      "lastName": "Lin",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "X. Q.",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiangyue",
+      "lastName": "Jin",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaojin",
+      "lastName": "Shen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaosha",
+      "lastName": "Chen",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaowen",
+      "lastName": "Sun",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xiaoxiang",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xinnan",
+      "lastName": "Song",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xinyi",
+      "lastName": "Zhou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xianzu",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Xinxia",
+      "lastName": "Shan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Y. K.",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Y. Q.",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Y. X.",
+      "lastName": "Wei",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yang",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yanhong",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yao",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yao",
+      "lastName": "Zhao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yaofeng",
+      "lastName": "Sun",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yaohui",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yi",
+      "lastName": "Yu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yichao",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yifan",
+      "lastName": "Shi",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yiliang",
+      "lastName": "Xiong",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ying",
+      "lastName": "He",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yishi",
+      "lastName": "Piao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yisong",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yixuan",
+      "lastName": "Tan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yiyang",
+      "lastName": "Ma",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yiyuan",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yongqiang",
+      "lastName": "Guo",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuan",
+      "lastName": "Ou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuduan",
+      "lastName": "Wang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yue",
+      "lastName": "Gong",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuheng",
+      "lastName": "Zou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yujia",
+      "lastName": "He",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yunfan",
+      "lastName": "Xiong",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuxiang",
+      "lastName": "Luo",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuxiang",
+      "lastName": "You",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuxuan",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuyang",
+      "lastName": "Zhou",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Y. X.",
+      "lastName": "Zhu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yanhong",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yanping",
+      "lastName": "Huang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yaohui",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yi",
+      "lastName": "Zheng",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuchen",
+      "lastName": "Zhu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yunxian",
+      "lastName": "Ma",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ying",
+      "lastName": "Tang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yukun",
+      "lastName": "Zha",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Yuting",
+      "lastName": "Yan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Z. Z.",
+      "lastName": "Ren",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zehui",
+      "lastName": "Ren",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhangli",
+      "lastName": "Sha",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhe",
+      "lastName": "Fu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhean",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhenda",
+      "lastName": "Xie",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhengyan",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhewen",
+      "lastName": "Hao",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhicheng",
+      "lastName": "Ma",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhigang",
+      "lastName": "Yan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhiyu",
+      "lastName": "Wu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zihui",
+      "lastName": "Gu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zijia",
+      "lastName": "Zhu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zijun",
+      "lastName": "Liu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zilin",
+      "lastName": "Li",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ziwei",
+      "lastName": "Xie",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Ziyang",
+      "lastName": "Song",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zizheng",
+      "lastName": "Pan",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhen",
+      "lastName": "Huang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhipeng",
+      "lastName": "Xu",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhongyu",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    },
+    {
+      "firstName": "Zhen",
+      "lastName": "Zhang",
+      "creatorType": "author"
+    }
+  ],
+  "year": 2025,
+  "date": "2025-09-18",
+  "abstract": "General reasoning represents a long-standing and formidable challenge in artificial intelligence. Recent breakthroughs, exemplified by large language models (LLMs) and chain-of-thought prompting, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent upon extensive human-annotated demonstrations, and models' capabilities are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification, and dynamic strategy adaptation. Consequently, the trained model achieves superior performance on verifiable tasks such as mathematics, coding competitions, and STEM fields, surpassing its counterparts trained via conventional supervised learning on human demonstrations. Moreover, the emergent reasoning patterns exhibited by these large-scale models can be systematically harnessed to guide and enhance the reasoning capabilities of smaller models.",
+  "tags": [
+    "@arxiv:Computer Science - Computation and Language",
+    "@arxiv:Computer Science - Artificial Intelligence",
+    "@arxiv:Computer Science - Machine Learning"
+  ],
+  "arxiv_id": "2501.12948",
+  "doi": "10.1038/s41586-025-09422-z",
+  "issn": "0028-0836, 1476-4687",
+  "publication": "Nature",
+  "volume": "645",
+  "issue": "8081",
+  "pages": "633-638",
+  "pdf_url": "https://arxiv.org/pdf/2501.12948",
+  "html_url": "https://arxiv.org/html/2501.12948",
+  "source_url": "https://arxiv.org/abs/2501.12948",
+  "code_repo": "https://github.com/deepseek-ai/deepseek-r1",
+  "body_source": "latex",
+  "body_quality": "high",
+  "bibtex_key": "2501.12948",
+  "citation_count": 5325,
+  "zotero_item_type": "journalArticle",
+  "meta_source": "translator",
+  "extra": "arXiv:2501.12948 [cs.CL]",
+  "summary": "DeepSeek-R1-Zero develops reasoning behaviors through large-scale RL without SFT, but produces unreadable and mixed-language outputs. DeepSeek-R1 adds cold-start data and multistage training, matching OpenAI-o1-1217 while releasing six distilled models from 1.5B to 70B parameters.",
+  "status": "completed",
+  "is_read": false,
+  "added_at": "2026-12-20T05:58:22.278Z",
+  "updated_at": "2026-12-20T05:58:32.869Z"
+}
