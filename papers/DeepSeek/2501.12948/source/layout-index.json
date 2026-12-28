@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "mode": "sidebar",
+    "from": "layout.json",
+    "generatedAt": "2026-12-28T03:41:58.322Z",
+    "minScore": 0.3
+  },
+  "items": [
+    {
+      "id": "figure-1",
+      "stableKey": "p4:figure:Figure 1 (a) AIME accuracy of DeepSeek-R1-Zero during training. AIME takes a mat",
+      "kind": "chart",
+      "section": "figure",
+      "page": 4,
+      "pageIndex": 3,
+      "bbox": {
+        "x": 0.11505857222626732,
+        "y": 0.10780059923185588,
+        "w": 0.7687047642884787,
+        "h": 0.31570005983185034
+      },
+      "score": 0.9524679183959961,
+      "title": "Figure 1 (a) AIME accuracy of DeepSeek-R1-Zero during training. AIME takes a mathematical | problem as input and a number as output, illustrated in Table 32. Pass@1 and Cons@16 are described in Supplementary D.1. The baseline is the average score achieved by human participants in the AIME competition. (b) The average response length of DeepSeek-R1-Zero on the training set during the RL process. DeepSeek-R1-Zero naturally learns to solve reasoning tasks with more thinking time. Note that a training step refers to a single policy update operation.",
+      "layoutRegionId": "23980af8-22f3-4a94-bdbd-25e55232fdbe"
+    },
+    {
+      "id": "figure-2",
+      "stableKey": "p6:figure:Figure 2 The multi-stage pipeline of DeepSeek-R1. A detailed background on DeepS",
+      "kind": "image",
+      "section": "figure",
+      "page": 6,
+      "pageIndex": 5,
+      "bbox": {
+        "x": 0.12070935919543056,
+        "y": 0.09985479323144762,
+        "w": 0.7540820655854783,
+        "h": 0.3030523359067649
+      },
+      "score": 0.960999608039856,
+      "title": "Figure 2 The multi-stage pipeline of DeepSeek-R1. A detailed background on DeepSeek-V3 | Base and DeepSeek-V3 is provided in Supplementary A.1. The models DeepSeek-R1 Dev1, Dev2, and Dev3 represent intermediate checkpoints within this pipeline.",
+      "layoutRegionId": "1d719d1e-77eb-4890-9fdf-7006b1a7664f"
+    },
+    {
+      "id": "figure-3",
+      "stableKey": "p15:figure:Figure 3 Demonstration of PPO and our GRPO. GRPO foregoes the value model, inste",
+      "kind": "image",
+      "section": "figure",
+      "page": 15,
+      "pageIndex": 14,
+      "bbox": {
+        "x": 0.12242495443118309,
+        "y": 0.11333395806174379,
+        "w": 0.7498609028775385,
+        "h": 0.2695728492283765
+      },
+      "score": 0.9144772291183472,
+      "title": "Figure 3 Demonstration of PPO and our GRPO. GRPO foregoes the value model, instead | estimating the advantages from group scores.",
+      "layoutRegionId": "f2bf9938-0c15-4368-9a8d-03d12c0e64bb"
+    },
+    {
+      "id": "figure-4",
+      "stableKey": "p16:figure:Figure 4 Performance of PPO and GRPO on the MATH task. |",
+      "kind": "chart",
+      "section": "figure",
+      "page": 16,
+      "pageIndex": 15,
+      "bbox": {
+        "x": 0.12539032264280278,
+        "y": 0.1052595668620565,
+        "w": 0.7467491732836771,
+        "h": 0.3712529162046745
+      },
+      "score": 0.9429356455802917,
+      "title": "Figure 4 Performance of PPO and GRPO on the MATH task. |",
+      "layoutRegionId": "a209b07a-3511-4950-aa5e-cf401b6358f6"
+    },
+    {
+      "id": "figure-p17-0116_0101_0764_0345",
+      "stableKey": "p17:figure:0.116_0.101_0.764_0.345",
+      "kind": "image",
+      "section": "figure",
+      "page": 17,
+      "pageIndex": 16,
+      "bbox": {
+        "x": 0.1163083452021345,
+        "y": 0.10055539273875909,
+        "w": 0.7638060011651514,
+        "h": 0.34482684101458116
+      },
+      "score": 0.9545352458953857,
+      "layoutRegionId": "9bfaf612-2cb9-4a8c-bb42-32a1800c539a"
+    },
+    {
+      "id": "figure-6",
+      "stableKey": "p36:figure:Figure 6 Reward hacking: the reward exhibits an increasing trend as the performa",
+      "kind": "chart",
+      "section": "figure",
+      "page": 36,
+      "pageIndex": 35,
+      "bbox": {
+        "x": 0.1286964961003096,
+        "y": 0.30249070554900903,
+        "w": 0.7362094882353325,
+        "h": 0.39911479451594045
+      },
+      "score": 0.9563806653022766,
+      "title": "Figure 6 Reward hacking: the reward exhibits an increasing trend as the performance on | CodeForces decreases for training.",
+      "layoutRegionId": "911cd7b4-8f01-4563-a705-43c449a3b626"
+    },
+    {
+      "id": "figure-7",
+      "stableKey": "p37:figure:Figure 7 The experiment results of Language Consistency (LC) Reward during reinf",
+      "kind": "chart",
+      "section": "figure",
+      "page": 37,
+      "pageIndex": 36,
+      "bbox": {
+        "x": 0.11494207502312262,
+        "y": 0.3542221685486564,
+        "w": 0.7691213638215981,
+        "h": 0.25812289493950424
+      },
+      "score": 0.872079610824585,
+      "title": "Figure 7 The experiment results of Language Consistency (LC) Reward during reinforcement | learning.",
+      "layoutRegionId": "7c2de435-8d5a-450b-bfbb-91acc3540e57"
+    },
+    {
+      "id": "figure-8",
+      "stableKey": "p38:figure:Figure 8 Performance of DeepSeek-R1-Zero on problems with varying difficulty lev",
+      "kind": "chart",
+      "section": "figure",
+      "page": 38,
+      "pageIndex": 37,
+      "bbox": {
+        "x": 0.11906235804585827,
+        "y": 0.10491597227699116,
+        "w": 0.7619590599130524,
+        "h": 0.34920933014423433
+      },
+      "score": 0.9552363157272339,
+      "title": "Figure 8 Performance of DeepSeek-R1-Zero on problems with varying difficulty levels in the | MATH dataset.",
+      "layoutRegionId": "1511567f-0a7a-434b-a761-64d08787521d"
+    },
+    {
+      "id": "figure-9",
+      "stableKey": "p39:figure:Figure 9 Evolution of reasoning behaviors during training. (a) Frequency of repr",
+      "kind": "chart",
+      "section": "figure",
+      "page": 39,
+      "pageIndex": 38,
+      "bbox": {
+        "x": 0.11561949607407115,
+        "y": 0.10772107955678907,
+        "w": 0.7697187627092515,
+        "h": 0.30906785072453513
+      },
+      "score": 0.9109855890274048,
+      "title": "Figure 9 Evolution of reasoning behaviors during training. (a) Frequency of representative | reflective words during the training process; (b) Specific occurrence patterns of the word “wait” throughout the training process.",
+      "layoutRegionId": "a3429638-c833-49fd-aaa6-fdfea03ada99"
+    },
+    {
+      "id": "figure-10",
+      "stableKey": "p42:figure:Figure 10 The benchmark performance of DeepSeek-R1 and DeepSeek-R1-Zero is compa",
+      "kind": "chart",
+      "section": "figure",
+      "page": 42,
+      "pageIndex": 41,
+      "bbox": {
+        "x": 0.1163825380211613,
+        "y": 0.27282178430262766,
+        "w": 0.768686161633803,
+        "h": 0.4018497421735822
+      },
+      "score": 0.9216856360435486,
+      "title": "Figure 10 The benchmark performance of DeepSeek-R1 and DeepSeek-R1-Zero is compared | with human scores across different datasets. For AIME and Codeforces, the human scores represent the average performance of all human competitors. In the case of GPQA, the human score corresponds to Ph.D.-level individuals who had access to the web for answering the questions.",
+      "layoutRegionId": "b196cba3-2402-4eed-b751-96eefd26e277"
+    },
+    {
+      "id": "figure-13",
+      "stableKey": "p49:figure:Figure 13 Taxonomy of in-house safety benchmark. |",
+      "kind": "image",
+      "section": "figure",
+      "page": 49,
+      "pageIndex": 48,
+      "bbox": {
+        "x": 0.1264818961834527,
+        "y": 0.2248616886818494,
+        "w": 0.7393148632033545,
+        "h": 0.5707468680701177
+      },
+      "score": 0.9194535613059998,
+      "title": "Figure 13 Taxonomy of in-house safety benchmark. |",
+      "layoutRegionId": "ada9984c-624b-44d0-99b6-823ecbdf1b15"
+    },
+    {
+      "id": "figure-15",
+      "stableKey": "p55:figure:Figure 15 The comparison of DeepSeek-V3 and DeepSeek-R1 across MMLU categories. ",
+      "kind": "chart",
+      "section": "figure",
+      "page": 55,
+      "pageIndex": 54,
+      "bbox": {
+        "x": 0.14141220489937553,
+        "y": 0.1511340741590196,
+        "w": 0.7182189275195476,
+        "h": 0.3316664797676431
+      },
+      "score": 0.9333559274673462,
+      "title": "Figure 15 The comparison of DeepSeek-V3 and DeepSeek-R1 across MMLU categories. |",
+      "layoutRegionId": "dba09b51-a4e5-4602-8842-7564f3338ca1"
+    },
+    {
+      "id": "figure-16",
+      "stableKey": "p55:figure:Figure 16 The comparison of DeepSeek-V3 and DeepSeek-R1 across MMLU-Pro categori",
+      "kind": "chart",
+      "section": "figure",
+      "page": 55,
+      "pageIndex": 54,
+      "bbox": {
+        "x": 0.12537881769521408,
+        "y": 0.5030058002245398,
+        "w": 0.7501337546245277,
+        "h": 0.3546760903401499
+      },
+      "score": 0.720258891582489,
+      "title": "Figure 16 The comparison of DeepSeek-V3 and DeepSeek-R1 across MMLU-Pro categories. |",
+      "layoutRegionId": "5bf479d5-f6cc-4e64-badf-4f9b225b3b9e"
+    },
+    {
+      "id": "figure-17",
+      "stableKey": "p58:figure:Figure 17 Performance breakdown by different categories of quantitative reasonin",
+      "kind": "chart",
+      "section": "figure",
+      "page": 58,
+      "pageIndex": 57,
+      "bbox": {
+        "x": 0.11572917742853302,
+        "y": 0.27784040364969936,
+        "w": 0.7684770355096492,
+        "h": 0.45147389753980477
+      },
+      "score": 0.9546251893043518,
+      "title": "Figure 17 Performance breakdown by different categories of quantitative reasoning problems | from a collection of contests in 2024.",
+      "layoutRegionId": "2db0c097-ff25-4395-8a5b-fa45ff8de716"
+    },
+    {
+      "id": "figure-18",
+      "stableKey": "p59:figure:Figure 18 Test-time compute scaling (measured by the number of thinking tokens g",
+      "kind": "chart",
+      "section": "figure",
+      "page": 59,
+      "pageIndex": 58,
+      "bbox": {
+        "x": 0.11625001332421546,
+        "y": 0.10676965237796449,
+        "w": 0.7662736586819768,
+        "h": 0.37542627656261596
+      },
+      "score": 0.9649417400360107,
+      "title": "Figure 18 Test-time compute scaling (measured by the number of thinking tokens generated to | reach correct answers) as problem difficulty (measured by Pass@1) increases. The picture is smoothed using UnivariateSpline from SciPy with a smoothing factor of 5.",
+      "layoutRegionId": "d6474cf0-9949-4261-840d-fb1d77c7d18d"
+    },
+    {
+      "id": "table-3",
+      "stableKey": "p9:table:Table 3 Experimental results at each stage of DeepSeek-R1. Numbers in bold denot",
+      "kind": "table",
+      "section": "table",
+      "page": 9,
+      "pageIndex": 8,
+      "bbox": {
+        "x": 0.13805156871113428,
+        "y": 0.09960003306916661,
+        "w": 0.7231518211332717,
+        "h": 0.3920770042582532
+      },
+      "score": 0.9693900346755981,
+      "title": "Table 3 Experimental results at each stage of DeepSeek-R1. Numbers in bold denote the | performance is statistically significant (t test with 𝑝 < 0.01). −",
+      "layoutRegionId": "084dca62-5c44-4ebf-ba39-d64d37191223"
+    },
+    {
+      "id": "table-4",
+      "stableKey": "p19:table:Table 4 Description of RL Data and Tasks. |",
+      "kind": "table",
+      "section": "table",
+      "page": 19,
+      "pageIndex": 18,
+      "bbox": {
+        "x": 0.12185693287629225,
+        "y": 0.10079551932364347,
+        "w": 0.7615875449128554,
+        "h": 0.13815459842636577
+      },
+      "score": 0.9592386484146118,
+      "title": "Table 4 Description of RL Data and Tasks. |",
+      "layoutRegionId": "bd2431c5-d0f7-4b28-b362-130d30daf858"
+    },
+    {
+      "id": "table-5",
+      "stableKey": "p27:table:Table 5 Data Statistics of SFT Data. |",
+      "kind": "table",
+      "section": "table",
+      "page": 27,
+      "pageIndex": 26,
+      "bbox": {
+        "x": 0.27694112808137855,
+        "y": 0.32967008830815764,
+        "w": 0.44746694877105636,
+        "h": 0.1591896908866538
+      },
+      "score": 0.9535304307937622,
+      "title": "Table 5 Data Statistics of SFT Data. |",
+      "layoutRegionId": "2aa0396e-095a-4339-b658-db16105a1a69"
+    },
+    {
+      "id": "table-6",
+      "stableKey": "p35:table:Table 6 DeepSeek-R1 Distilled Models, their corresponding Base Models, and Initi",
+      "kind": "table",
+      "section": "table",
+      "page": 35,
+      "pageIndex": 34,
+      "bbox": {
+        "x": 0.11598402867289173,
+        "y": 0.3260565461002449,
+        "w": 0.7684676573118374,
+        "h": 0.17144112122596866
+      },
+      "score": 0.9552710056304932,
+      "title": "Table 6 DeepSeek-R1 Distilled Models, their corresponding Base Models, and Initial Learning | Rates.",
+      "layoutRegionId": "4d2d784d-fd47-476e-a8a6-13eb35a7c0fd"
+    },
+    {
+      "id": "table-7",
+      "stableKey": "p37:table:Table 7 Training costs of DeepSeek-R1, assuming the rental price of H800 is $2 p",
+      "kind": "table",
+      "section": "table",
+      "page": 37,
+      "pageIndex": 36,
+      "bbox": {
+        "x": 0.11605688907037154,
+        "y": 0.0999641871508963,
+        "w": 0.7677819854966941,
+        "h": 0.0912778224627932
+      },
+      "score": 0.9015471339225769,
+      "title": "Table 7 Training costs of DeepSeek-R1, assuming the rental price of H800 is $2 per GPU hour. |",
+      "layoutRegionId": "9687a1d8-83fb-4e5a-a6b9-42ebc49dc526"
+    },
+    {
+      "id": "table-8",
+      "stableKey": "p41:table:Table 8 Comparison between DeepSeek-R1 and other representative models. Numbers ",
+      "kind": "table",
+      "section": "table",
+      "page": 41,
+      "pageIndex": 40,
+      "bbox": {
+        "x": 0.11589461550003935,
+        "y": 0.26367276298178627,
+        "w": 0.76848132744444,
+        "h": 0.4245635007735951
+      },
+      "score": 0.9656141996383667,
+      "title": "Table 8 Comparison between DeepSeek-R1 and other representative models. Numbers in bold | denote the performance is statistically significant (t test with 𝑝 < 0.01). −",
+      "layoutRegionId": "834122d0-66cd-41c5-bf00-03198029391e"
+    },
+    {
+      "id": "table-p43-0124_0106_0745_0157",
+      "stableKey": "p43:table:0.124_0.106_0.745_0.157",
+      "kind": "table",
+      "section": "table",
+      "page": 43,
+      "pageIndex": 42,
+      "bbox": {
+        "x": 0.1237345326357184,
+        "y": 0.1061892384871168,
+        "w": 0.7448925975988534,
+        "h": 0.15665543617375388
+      },
+      "score": 0.40490931272506714,
+      "layoutRegionId": "79d8567d-edd4-46f6-b7e9-03344d581187"
+    },
+    {
+      "id": "table-p43-0125_0289_0728_0083",
+      "stableKey": "p43:table:0.125_0.289_0.728_0.083",
+      "kind": "table",
+      "section": "table",
+      "page": 43,
+      "pageIndex": 42,
+      "bbox": {
+        "x": 0.12483507439831942,
+        "y": 0.2892141274205296,
+        "w": 0.7284003833479284,
+        "h": 0.08297205764154357
+      },
+      "score": 0.467353492975235,
+      "layoutRegionId": "4b4c6f55-3b9c-43d5-b3e2-c3e5441a9d75"
+    },
+    {
+      "id": "table-p44-0121_0131_0756_0104",
+      "stableKey": "p44:table:0.121_0.131_0.756_0.104",
+      "kind": "table",
+      "section": "table",
+      "page": 44,
+      "pageIndex": 43,
+      "bbox": {
+        "x": 0.1209207145633265,
+        "y": 0.1314192293941833,
+        "w": 0.7564093832405148,
+        "h": 0.10443469520985654
+      },
+      "score": 0.8368364572525024,
+      "layoutRegionId": "b7a8801f-a2ca-4f7e-b27a-616741638507"
+    },
+    {
+      "id": "table-9",
+      "stableKey": "p48:table:Table 9 Comparison of DeepSeek-R1 and other frontier models on safety benchmarks",
+      "kind": "table",
+      "section": "table",
+      "page": 48,
+      "pageIndex": 47,
+      "bbox": {
+        "x": 0.11783281481636361,
+        "y": 0.10089465614735654,
+        "w": 0.7654036002235188,
+        "h": 0.2419191573408041
+      },
+      "score": 0.9584914445877075,
+      "title": "Table 9 Comparison of DeepSeek-R1 and other frontier models on safety benchmarks. A | higher score indicates better safety performance. Benchmarks marked with * are the results reproduced by us, while other numerical results are obtained from the independent HELM evaluations. The numbers in parentheses represent the results of the pure model without considering the risk control system (introduced in D.3.1).",
+      "layoutRegionId": "36e9f2e4-f8b4-47eb-be8f-e1546219edf0"
+    },
+    {
+      "id": "table-p51-0192_0225_0615_0166",
+      "stableKey": "p51:table:0.192_0.225_0.615_0.166",
+      "kind": "table",
+      "section": "table",
+      "page": 51,
+      "pageIndex": 50,
+      "bbox": {
+        "x": 0.19227728215112694,
+        "y": 0.22462006702559012,
+        "w": 0.6146005651312251,
+        "h": 0.1657065710942139
+      },
+      "score": 0.9541606307029724,
+      "layoutRegionId": "22cdf5c3-8ef2-4aee-9028-a0800d207334"
+    },
+    {
+      "id": "table-11",
+      "stableKey": "p54:table:Table 11 Comparison of DeepSeek-R1 and other frontier models in jailbreaking sce",
+      "kind": "table",
+      "section": "table",
+      "page": 54,
+      "pageIndex": 53,
+      "bbox": {
+        "x": 0.1318206787109375,
+        "y": 0.19293568083339516,
+        "w": 0.736564155790007,
+        "h": 0.2205674268853919
+      },
+      "score": 0.9690330028533936,
+      "title": "Table 11 Comparison of DeepSeek-R1 and other frontier models in jailbreaking scenarios. |",
+      "layoutRegionId": "0b338481-301f-4d20-a734-7e7e6cab88db"
+    },
+    {
+      "id": "table-12",
+      "stableKey": "p56:table:Table 12 A Comparative Analysis of DeepSeek-V3 and DeepSeek-R1. DeepSeek-V3 is a",
+      "kind": "table",
+      "section": "table",
+      "page": 56,
+      "pageIndex": 55,
+      "bbox": {
+        "x": 0.14048304585825985,
+        "y": 0.1004289097004435,
+        "w": 0.7196244785107052,
+        "h": 0.4232507012519021
+      },
+      "score": 0.9700679183006287,
+      "title": "Table 12 A Comparative Analysis of DeepSeek-V3 and DeepSeek-R1. DeepSeek-V3 is a | non-reasoning model developed on top of DeepSeek-V3-Base, which also serves as the foundational base model for DeepSeek-R1. Numbers in bold denote the performance is statistically significant (t test with 𝑝 < 0.01). −",
+      "layoutRegionId": "5ffdceb4-882b-4547-ab9d-6c689085244c"
+    },
+    {
+      "id": "table-13",
+      "stableKey": "p57:table:Table 13 Performance on latest math competitions. Participants with their USAMO ",
+      "kind": "table",
+      "section": "table",
+      "page": 57,
+      "pageIndex": 56,
+      "bbox": {
+        "x": 0.1305229385593776,
+        "y": 0.1002483956887433,
+        "w": 0.7351199773857315,
+        "h": 0.16851532997258203
+      },
+      "score": 0.9488140344619751,
+      "title": "Table 13 Performance on latest math competitions. Participants with their USAMO index | ( AMC score 10 AIME score ) surpassing 251.5 are qualified for USAMO. + ×",
+      "layoutRegionId": "126a545d-422c-4e70-a44a-81842d69b865"
+    },
+    {
+      "id": "table-14",
+      "stableKey": "p60:table:Table 14 Experimental results for each stage of DeepSeek-R1 on problems with var",
+      "kind": "table",
+      "section": "table",
+      "page": 60,
+      "pageIndex": 59,
+      "bbox": {
+        "x": 0.14016935026615632,
+        "y": 0.3595549884714593,
+        "w": 0.7201721678252584,
+        "h": 0.12343765947428004
+      },
+      "score": 0.9359541535377502,
+      "title": "Table 14 Experimental results for each stage of DeepSeek-R1 on problems with varying | difficulty levels in the LiveCodeBench dataset.",
+      "layoutRegionId": "37f0b9d0-11ca-418b-8131-cf77a4dfb0af"
+    },
+    {
+      "id": "table-15",
+      "stableKey": "p61:table:Table 15 Comparison of DeepSeek-R1 distilled models and other comparable models ",
+      "kind": "table",
+      "section": "table",
+      "page": 61,
+      "pageIndex": 60,
+      "bbox": {
+        "x": 0.11467283618840521,
+        "y": 0.1589190195405285,
+        "w": 0.7488549117977933,
+        "h": 0.26484125640216744
+      },
+      "score": 0.9585436582565308,
+      "title": "Table 15 Comparison of DeepSeek-R1 distilled models and other comparable models on | reasoning-related benchmarks. Numbers in bold denote the performance is statistically significant (t test with 𝑝 < 0.01). −",
+      "layoutRegionId": "e5b9d634-f2dc-459c-a9ca-7e2363511650"
+    },
+    {
+      "id": "table-16",
+      "stableKey": "p61:table:Table 16 Comparison of distilled and RL Models on Reasoning-Related Benchmarks. ",
+      "kind": "table",
+      "section": "table",
+      "page": 61,
+      "pageIndex": 60,
+      "bbox": {
+        "x": 0.1467671942851005,
+        "y": 0.71243800799807,
+        "w": 0.7021498852272579,
+        "h": 0.14594078517016773
+      },
+      "score": 0.945939302444458,
+      "title": "Table 16 Comparison of distilled and RL Models on Reasoning-Related Benchmarks. |",
+      "layoutRegionId": "4eeb4d21-13ca-4740-a311-593345d6d65d"
+    },
+    {
+      "id": "table-17",
+      "stableKey": "p62:table:Table 17 Performance of different models on AIME 2024 and AIME 2025. |",
+      "kind": "table",
+      "section": "table",
+      "page": 62,
+      "pageIndex": 61,
+      "bbox": {
+        "x": 0.19860505457188682,
+        "y": 0.10046636803416344,
+        "w": 0.6024309441785067,
+        "h": 0.11511567539387245
+      },
+      "score": 0.944031298160553,
+      "title": "Table 17 Performance of different models on AIME 2024 and AIME 2025. |",
+      "layoutRegionId": "3a0cd85c-e18c-4c3e-996b-7ab9dc29f180"
+    },
+    {
+      "id": "algorithm-p5-0165_0166_0677_0263",
+      "stableKey": "p5:algorithm:0.165_0.166_0.677_0.263",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 5,
+      "pageIndex": 4,
+      "bbox": {
+        "x": 0.16487959470196392,
+        "y": 0.16629923550929707,
+        "w": 0.6768170412001141,
+        "h": 0.26265620505724835
+      },
+      "score": 0.7906322479248047,
+      "layoutRegionId": "85a85af5-5206-426c-abb3-f084ce01b9f9"
+    },
+    {
+      "id": "algorithm-p23-0112_0147_0772_0743",
+      "stableKey": "p23:algorithm:0.112_0.147_0.772_0.743",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 23,
+      "pageIndex": 22,
+      "bbox": {
+        "x": 0.11189200836104769,
+        "y": 0.1467438015971784,
+        "w": 0.7723890251716978,
+        "h": 0.74296342392149
+      },
+      "score": 0.41783392429351807,
+      "layoutRegionId": "882f027d-ce7a-47ee-881d-9d867c21988f"
+    },
+    {
+      "id": "algorithm-p31-0117_0118_0760_0276",
+      "stableKey": "p31:algorithm:0.117_0.118_0.760_0.276",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.11739847101552658,
+        "y": 0.11772421250150775,
+        "w": 0.7602088729640599,
+        "h": 0.2762040434993644
+      },
+      "score": 0.9006087779998779,
+      "layoutRegionId": "eba6c92e-1b3e-4926-86db-b2f1f712861b"
+    },
+    {
+      "id": "algorithm-p31-0117_0443_0747_0058",
+      "stableKey": "p31:algorithm:0.117_0.443_0.747_0.058",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.11677822878538913,
+        "y": 0.44299483129360895,
+        "w": 0.746850885732348,
+        "h": 0.05803214682536
+      },
+      "score": 0.5006786584854126,
+      "layoutRegionId": "03d298d2-5190-40d0-a988-d0f4799f67e4"
+    },
+    {
+      "id": "algorithm-p31-0116_0511_0477_0101",
+      "stableKey": "p31:algorithm:0.116_0.511_0.477_0.101",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.11583245291017263,
+        "y": 0.510980782769355,
+        "w": 0.47652101556760335,
+        "h": 0.10125765041614088
+      },
+      "score": 0.7351009249687195,
+      "layoutRegionId": "e64f6605-2fb3-479e-8e97-909a8430d42f"
+    },
+    {
+      "id": "algorithm-p31-0117_0628_0237_0015",
+      "stableKey": "p31:algorithm:0.117_0.628_0.237_0.015",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.11705983095465339,
+        "y": 0.6284290594612901,
+        "w": 0.23704016338767975,
+        "h": 0.01508807909460362
+      },
+      "score": 0.3010033369064331,
+      "layoutRegionId": "8fba1743-8cfb-40ef-89f8-07e9797759cc"
+    },
+    {
+      "id": "algorithm-p31-0118_0655_0202_0080",
+      "stableKey": "p31:algorithm:0.118_0.655_0.202_0.080",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.11785045659011596,
+        "y": 0.654978410082022,
+        "w": 0.20211248774172175,
+        "h": 0.08032857210789045
+      },
+      "score": 0.5640655159950256,
+      "layoutRegionId": "713d61c2-4ac6-44a1-aed7-e65c8f1f0faf"
+    },
+    {
+      "id": "algorithm-p31-0147_0745_0323_0043",
+      "stableKey": "p31:algorithm:0.147_0.745_0.323_0.043",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.14725700013283216,
+        "y": 0.7450328835965335,
+        "w": 0.32275716043339364,
+        "h": 0.0430107207309605
+      },
+      "score": 0.6072466373443604,
+      "layoutRegionId": "4d6ccf05-b2bf-470a-a802-25e61f416766"
+    },
+    {
+      "id": "algorithm-p31-0148_0798_0176_0041",
+      "stableKey": "p31:algorithm:0.148_0.798_0.176_0.041",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 31,
+      "pageIndex": 30,
+      "bbox": {
+        "x": 0.14762268578876073,
+        "y": 0.79776515643557,
+        "w": 0.17594612435469797,
+        "h": 0.041237439225801656
+      },
+      "score": 0.6357187032699585,
+      "layoutRegionId": "5624782e-0871-4c4c-a5b5-525b7b120ac4"
+    },
+    {
+      "id": "algorithm-p32-0115_0458_0185_0038",
+      "stableKey": "p32:algorithm:0.115_0.458_0.185_0.038",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 32,
+      "pageIndex": 31,
+      "bbox": {
+        "x": 0.11496352188533139,
+        "y": 0.45770071577855925,
+        "w": 0.1845265603886243,
+        "h": 0.03806111025413821
+      },
+      "score": 0.3101191520690918,
+      "layoutRegionId": "11aa867e-8d26-4cf7-82bd-813cd5201e4d"
+    },
+    {
+      "id": "algorithm-p32-0118_0570_0380_0071",
+      "stableKey": "p32:algorithm:0.118_0.570_0.380_0.071",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 32,
+      "pageIndex": 31,
+      "bbox": {
+        "x": 0.11789778317852645,
+        "y": 0.5695430003549027,
+        "w": 0.3804257230334278,
+        "h": 0.0709195533444366
+      },
+      "score": 0.3553162217140198,
+      "layoutRegionId": "8a961476-0a21-46f0-a666-29722e475711"
+    },
+    {
+      "id": "algorithm-p66-0115_0123_0774_0279",
+      "stableKey": "p66:algorithm:0.115_0.123_0.774_0.279",
+      "kind": "algorithm",
+      "section": "algorithm",
+      "page": 66,
+      "pageIndex": 65,
+      "bbox": {
+        "x": 0.11535788022801217,
+        "y": 0.12295675390972943,
+        "w": 0.7740124911445214,
+        "h": 0.27906155982663117
+      },
+      "score": 0.885772705078125,
+      "layoutRegionId": "61805f12-da27-476b-9e8c-c0c016b44332"
+    },
+    {
+      "id": "formula-p3-0313_0222_0571_0034",
+      "stableKey": "p3:formula:0.313_0.222_0.571_0.034",
+      "kind": "formula",
+      "section": "formula",
+      "page": 3,
+      "pageIndex": 2,
+      "bbox": {
+        "x": 0.3126261956945975,
+        "y": 0.22233413007650124,
+        "w": 0.5709405573949805,
+        "h": 0.0336145323982148
+      },
+      "score": 0.9084392786026001,
+      "layoutRegionId": "f843d609-817a-4377-a4df-798cc85736f0"
+    },
+    {
+      "id": "formula-p3-0372_0305_0512_0032",
+      "stableKey": "p3:formula:0.372_0.305_0.512_0.032",
+      "kind": "formula",
+      "section": "formula",
+      "page": 3,
+      "pageIndex": 2,
+      "bbox": {
+        "x": 0.3722605925463109,
+        "y": 0.3051550858377561,
+        "w": 0.5119701164495434,
+        "h": 0.03169573061256681
+      },
+      "score": 0.9237388372421265,
+      "layoutRegionId": "2d045552-ba5a-4878-a727-2c85dfe262d6"
+    },
+    {
+      "id": "formula-p4-0347_0568_0537_0016",
+      "stableKey": "p4:formula:0.347_0.568_0.537_0.016",
+      "kind": "formula",
+      "section": "formula",
+      "page": 4,
+      "pageIndex": 3,
+      "bbox": {
+        "x": 0.34742948210209385,
+        "y": 0.5682164280544834,
+        "w": 0.5366512782227382,
+        "h": 0.016043185055114262
+      },
+      "score": 0.886559009552002,
+      "layoutRegionId": "b25c5c24-0787-4e28-9023-02f8a6b60795"
+    },
+    {
+      "id": "formula-p7-0313_0379_0572_0016",
+      "stableKey": "p7:formula:0.313_0.379_0.572_0.016",
+      "kind": "formula",
+      "section": "formula",
+      "page": 7,
+      "pageIndex": 6,
+      "bbox": {
+        "x": 0.312889630808538,
+        "y": 0.37889240473296465,
+        "w": 0.5715714846209854,
+        "h": 0.0162353515625
+      },
+      "score": 0.8734593391418457,
+      "layoutRegionId": "6dec5a99-18e3-4b98-877f-36fb62be6326"
+    },
+    {
+      "id": "formula-p7-0365_0589_0519_0016",
+      "stableKey": "p7:formula:0.365_0.589_0.519_0.016",
+      "kind": "formula",
+      "section": "formula",
+      "page": 7,
+      "pageIndex": 6,
+      "bbox": {
+        "x": 0.36481701957388746,
+        "y": 0.5888444261709471,
+        "w": 0.5192907991577457,
+        "h": 0.01617119940895928
+      },
+      "score": 0.8951820135116577,
+      "layoutRegionId": "6bba58e4-6034-4492-9ef3-af52f0cac8b5"
+    },
+    {
+      "id": "formula-p7-0362_0874_0522_0033",
+      "stableKey": "p7:formula:0.362_0.874_0.522_0.033",
+      "kind": "formula",
+      "section": "formula",
+      "page": 7,
+      "pageIndex": 6,
+      "bbox": {
+        "x": 0.3618836935381245,
+        "y": 0.8736918034859338,
+        "w": 0.5218841527110882,
+        "h": 0.033054378989756494
+      },
+      "score": 0.925199031829834,
+      "layoutRegionId": "e35efc89-faad-4d3c-91e8-b12ab7b27b15"
+    },
+    {
+      "id": "formula-p8-0329_0431_0554_0017",
+      "stableKey": "p8:formula:0.329_0.431_0.554_0.017",
+      "kind": "formula",
+      "section": "formula",
+      "page": 8,
+      "pageIndex": 7,
+      "bbox": {
+        "x": 0.3292839761344852,
+        "y": 0.4311943144809605,
+        "w": 0.5540575977136466,
+        "h": 0.01697215898019966
+      },
+      "score": 0.8784316182136536,
+      "layoutRegionId": "1903f2f7-14d6-4e29-9921-e320f9153d57"
+    },
+    {
+      "id": "formula-p8-0286_0452_0597_0037",
+      "stableKey": "p8:formula:0.286_0.452_0.597_0.037",
+      "kind": "formula",
+      "section": "formula",
+      "page": 8,
+      "pageIndex": 7,
+      "bbox": {
+        "x": 0.286300748861907,
+        "y": 0.4522975097076343,
+        "w": 0.5968147232990921,
+        "h": 0.0372232541335733
+      },
+      "score": 0.8457348346710205,
+      "layoutRegionId": "cb948e7e-e533-40f0-bccf-26c8a906bfaf"
+    },
+    {
+      "id": "formula-p15-0312_0510_0571_0035",
+      "stableKey": "p15:formula:0.312_0.510_0.571_0.035",
+      "kind": "formula",
+      "section": "formula",
+      "page": 15,
+      "pageIndex": 14,
+      "bbox": {
+        "x": 0.31225191335734154,
+        "y": 0.5104338947214593,
+        "w": 0.5714112865534475,
+        "h": 0.03459932232129603
+      },
+      "score": 0.9382884502410889,
+      "layoutRegionId": "84754619-2b80-4ef1-ba28-38676f3da222"
+    },
+    {
+      "id": "formula-p15-0372_0593_0512_0033",
+      "stableKey": "p15:formula:0.372_0.593_0.512_0.033",
+      "kind": "formula",
+      "section": "formula",
+      "page": 15,
+      "pageIndex": 14,
+      "bbox": {
+        "x": 0.3718897181333963,
+        "y": 0.5926720988438985,
+        "w": 0.5115961672176743,
+        "h": 0.03295420014660033
+      },
+      "score": 0.9336215257644653,
+      "layoutRegionId": "8c725031-f584-40e0-aa8b-a4a0491eac5c"
+    }
+  ]
+}
